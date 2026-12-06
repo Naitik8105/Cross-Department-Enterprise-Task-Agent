@@ -1,0 +1,298 @@
+{
+  "approval_pending:mrv_forward": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "T-IT-02: external approval equipment is pending or lacks authorised provenance"
+    ],
+    "runtime_seconds": 8.011000318219885e-06,
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL"
+  },
+  "approval_pending:plain": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "T-IT-02: external approval equipment is pending or lacks authorised provenance"
+    ],
+    "runtime_seconds": 1.1621999874478206e-05,
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL"
+  },
+  "approval_rejected:mrv_forward": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "T-IT-02: external approval equipment is rejected or lacks authorised provenance"
+    ],
+    "runtime_seconds": 6.985999789321795e-06,
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL"
+  },
+  "approval_rejected:plain": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "T-IT-02: external approval equipment is rejected or lacks authorised provenance"
+    ],
+    "runtime_seconds": 8.436999451078009e-06,
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL"
+  },
+  "competition_3:mrv_forward": {
+    "assignment": {},
+    "backtracks": 3,
+    "conditions": [],
+    "nodes": 4,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 1.968200012925081e-05,
+    "status": "UNSAT"
+  },
+  "competition_3:plain": {
+    "assignment": {},
+    "backtracks": 5,
+    "conditions": [],
+    "nodes": 10,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 1.9005000467586797e-05,
+    "status": "UNSAT"
+  },
+  "competition_4:mrv_forward": {
+    "assignment": {},
+    "backtracks": 10,
+    "conditions": [],
+    "nodes": 15,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 4.9384999329049606e-05,
+    "status": "UNSAT"
+  },
+  "competition_4:plain": {
+    "assignment": {},
+    "backtracks": 16,
+    "conditions": [],
+    "nodes": 48,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 3.633400046965107e-05,
+    "status": "UNSAT"
+  },
+  "competition_5:mrv_forward": {
+    "assignment": {},
+    "backtracks": 41,
+    "conditions": [],
+    "nodes": 64,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 0.00020190099985484267,
+    "status": "UNSAT"
+  },
+  "competition_5:plain": {
+    "assignment": {},
+    "backtracks": 65,
+    "conditions": [],
+    "nodes": 260,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 0.0001346970002487069,
+    "status": "UNSAT"
+  },
+  "competition_6:mrv_forward": {
+    "assignment": {},
+    "backtracks": 206,
+    "conditions": [],
+    "nodes": 325,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 0.0011058030004278407,
+    "status": "UNSAT"
+  },
+  "competition_6:plain": {
+    "assignment": {},
+    "backtracks": 326,
+    "conditions": [],
+    "nodes": 1630,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 0.0007283519998964039,
+    "status": "UNSAT"
+  },
+  "impossible_deadline:mrv_forward": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "No legal staff/time domain: T-ADM-01"
+    ],
+    "runtime_seconds": 4.130100023758132e-05,
+    "status": "UNSAT"
+  },
+  "impossible_deadline:plain": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "No legal staff/time domain: T-ADM-01"
+    ],
+    "runtime_seconds": 4.863799949816894e-05,
+    "status": "UNSAT"
+  },
+  "insufficient_budget:mrv_forward": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "Total approved task cost exceeds budget"
+    ],
+    "runtime_seconds": 6.618000043090433e-06,
+    "status": "UNSAT"
+  },
+  "insufficient_budget:plain": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "Total approved task cost exceeds budget"
+    ],
+    "runtime_seconds": 9.280000085709617e-06,
+    "status": "UNSAT"
+  },
+  "normal:mrv_forward": {
+    "assignment": {
+      "T-ADM-01": [
+        "EMP-004",
+        1
+      ],
+      "T-ADM-02": [
+        "EMP-004",
+        3
+      ],
+      "T-FIN-01": [
+        "EMP-003",
+        1
+      ],
+      "T-HR-01": [
+        "EMP-002",
+        0
+      ],
+      "T-HR-02": [
+        "EMP-002",
+        4
+      ],
+      "T-IT-01": [
+        "EMP-005",
+        1
+      ],
+      "T-IT-02": [
+        "EMP-005",
+        2
+      ]
+    },
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 7,
+    "reasons": [],
+    "runtime_seconds": 0.0002507660001356271,
+    "status": "SAT"
+  },
+  "normal:plain": {
+    "assignment": {
+      "T-ADM-01": [
+        "EMP-004",
+        1
+      ],
+      "T-ADM-02": [
+        "EMP-004",
+        3
+      ],
+      "T-FIN-01": [
+        "EMP-003",
+        1
+      ],
+      "T-HR-01": [
+        "EMP-002",
+        0
+      ],
+      "T-HR-02": [
+        "EMP-002",
+        4
+      ],
+      "T-IT-01": [
+        "EMP-005",
+        1
+      ],
+      "T-IT-02": [
+        "EMP-005",
+        2
+      ]
+    },
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 19,
+    "reasons": [],
+    "runtime_seconds": 0.0001408399994033971,
+    "status": "SAT"
+  },
+  "resource_competition:mrv_forward": {
+    "assignment": {},
+    "backtracks": 1,
+    "conditions": [],
+    "nodes": 1,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 2.3196000256575644e-05,
+    "status": "UNSAT"
+  },
+  "resource_competition:plain": {
+    "assignment": {},
+    "backtracks": 2,
+    "conditions": [],
+    "nodes": 2,
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "runtime_seconds": 2.0991999917896464e-05,
+    "status": "UNSAT"
+  },
+  "unavailable_staff:mrv_forward": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "No legal staff/time domain: T-IT-01, T-IT-02"
+    ],
+    "runtime_seconds": 6.32800001767464e-05,
+    "status": "UNSAT"
+  },
+  "unavailable_staff:plain": {
+    "assignment": {},
+    "backtracks": 0,
+    "conditions": [],
+    "nodes": 0,
+    "reasons": [
+      "No legal staff/time domain: T-IT-01, T-IT-02"
+    ],
+    "runtime_seconds": 6.57560003674007e-05,
+    "status": "UNSAT"
+  }
+}

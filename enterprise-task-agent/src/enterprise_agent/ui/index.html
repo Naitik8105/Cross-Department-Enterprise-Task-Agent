@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enterprise workbench</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><span class="mark">E</span><strong>Enterprise workbench</strong><span class="local">Local simulation</span></header>
+<main><nav aria-label="Workspace"><button data-tab="cases" aria-current="page">Case runner</button><button data-tab="records">Records &amp; directory</button><button data-tab="evaluation">Evaluation</button></nav>
+<section id="cases"><h1>Case runner</h1><p>Type a request. The manager agent interprets it, the department agents gather evidence and act, and every decision is checked by the search, CSP, planning, Bayesian and RL modules.</p>
+<div class="layout"><form id="run"><h2>Request</h2><label>Example workflow<select name="case" id="workflows"></select></label>
+<label>Request text<textarea name="request" id="request" rows="3" maxlength="1000"></textarea></label>
+<label>Requester role<select name="requester" id="requesters"><option value="">Default for the workflow</option></select></label><label>Scenario<select name="scenario" id="scenarios"></select></label>
+<label id="approval" hidden>Simulated director response<select name="decision" disabled><option value="">Sample the director's response (seeded)</option><option value="approved">Approve this case</option><option value="rejected">Reject this case</option></select></label>
+<label>Scheduling algorithm<select name="solver"><option value="mrv">MRV + forward checking</option><option value="plain">Plain backtracking</option></select></label>
+<label>Execution policy<select name="policy"><option value="q_learning">Q-learning</option><option value="rules">Rule baseline</option></select></label>
+<label>Random seed<input type="number" name="seed" value="7" required></label><button class="action">Run case</button></form>
+<div id="out" aria-live="polite" class="output"><h2>Case report</h2><p>Run a case to inspect its schedule, evidence and departmental handoffs.</p></div></div></section>
+<section id="records" hidden><h1>Records &amp; directory</h1><p>Search coursework policies and 163 published EnterpriseBench service tickets under a simulated role.</p>
+<div class="layout"><form id="lookup"><label>Search terms<input name="q" value="email account"></label><label>Reader role<select name="role" id="roles"></select></label>
+<label>Ranking<select name="method"><option value="tfidf">TF-IDF cosine</option><option value="keyword">Keyword overlap</option></select></label>
+<label>Directory path to HR manager<select name="graph"><option value="bfs">Breadth-first</option><option value="dfs">Depth-first</option></select></label><button class="action">Search</button></form><div id="matches" class="output" aria-live="polite"><h2>Search results</h2></div></div></section>
+<section id="evaluation" hidden><h1>Evaluation</h1><p>Measured results from the repository experiments.</p><div id="metrics" class="output"></div></section></main></body></html>

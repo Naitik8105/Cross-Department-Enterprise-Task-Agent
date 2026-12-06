@@ -1,0 +1,49 @@
+{
+  "input": "EMP-014 -> HR_MANAGER; equipment approval; restricted payroll as IT_ADMIN",
+  "graph": {
+    "bfs": {
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "visited": 5,
+      "runtime_seconds": 1.676900046732044e-05
+    },
+    "dfs": {
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "visited": 3,
+      "runtime_seconds": 5.437000254460145e-06
+    }
+  },
+  "equipment": [
+    {
+      "id": "DOC-001",
+      "title": "Equipment approval policy",
+      "score": 0.6301739224639318,
+      "snippet": "Equipment laptop purchase requires director external approval and finance budget check.",
+      "rank": 1
+    },
+    {
+      "id": "DOC-016",
+      "title": "Approval rejection",
+      "score": 0.3302762212086085,
+      "snippet": "Rejected equipment approval cannot purchase request manager verification.",
+      "rank": 2
+    },
+    {
+      "id": "DOC-008",
+      "title": "Equipment request ticket",
+      "score": 0.2919270175701305,
+      "snippet": "Laptop equipment purchase request approval pending finance budget.",
+      "rank": 3
+    }
+  ],
+  "restricted": [],
+  "edge_oov": [],
+  "reason": "Directory IDs/roles are public; documents are filtered before any ranking statistics."
+}

@@ -1,0 +1,107 @@
+CSP: joint employee/start domains; slots [start, end); external approvals are immutable inputs.
+{
+  "normal": {
+    "status": "SAT",
+    "assignment": {
+      "T-HR-01": [
+        "EMP-002",
+        0
+      ],
+      "T-FIN-01": [
+        "EMP-003",
+        1
+      ],
+      "T-ADM-01": [
+        "EMP-004",
+        1
+      ],
+      "T-ADM-02": [
+        "EMP-004",
+        3
+      ],
+      "T-HR-02": [
+        "EMP-002",
+        4
+      ],
+      "T-IT-02": [
+        "EMP-005",
+        2
+      ],
+      "T-IT-01": [
+        "EMP-005",
+        1
+      ]
+    },
+    "reasons": [],
+    "conditions": [],
+    "nodes": 7,
+    "backtracks": 0,
+    "runtime_seconds": 0.0003102000000581029
+  },
+  "unavailable_staff": {
+    "status": "UNSAT",
+    "assignment": {},
+    "reasons": [
+      "No legal staff/time domain: T-IT-01, T-IT-02"
+    ],
+    "conditions": [],
+    "nodes": 0,
+    "backtracks": 0,
+    "runtime_seconds": 8.323300062329508e-05
+  },
+  "resource_competition": {
+    "status": "UNSAT",
+    "assignment": {},
+    "reasons": [
+      "Exhausted staff/time assignments under non-overlap and precedence constraints; not a minimal conflict explanation"
+    ],
+    "conditions": [],
+    "nodes": 1,
+    "backtracks": 1,
+    "runtime_seconds": 2.923600004578475e-05
+  },
+  "approval_pending": {
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+    "assignment": {},
+    "reasons": [
+      "T-IT-02: external approval equipment is pending or lacks authorised provenance"
+    ],
+    "conditions": [],
+    "nodes": 0,
+    "backtracks": 0,
+    "runtime_seconds": 1.152400000137277e-05
+  },
+  "approval_rejected": {
+    "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+    "assignment": {},
+    "reasons": [
+      "T-IT-02: external approval equipment is rejected or lacks authorised provenance"
+    ],
+    "conditions": [],
+    "nodes": 0,
+    "backtracks": 0,
+    "runtime_seconds": 1.0920000022451859e-05
+  },
+  "insufficient_budget": {
+    "status": "UNSAT",
+    "assignment": {},
+    "reasons": [
+      "Total approved task cost exceeds budget"
+    ],
+    "conditions": [],
+    "nodes": 0,
+    "backtracks": 0,
+    "runtime_seconds": 9.983999916585162e-06
+  },
+  "impossible_deadline": {
+    "status": "UNSAT",
+    "assignment": {},
+    "reasons": [
+      "No legal staff/time domain: T-ADM-01"
+    ],
+    "conditions": [],
+    "nodes": 0,
+    "backtracks": 0,
+    "runtime_seconds": 5.302800036588451e-05
+  }
+}

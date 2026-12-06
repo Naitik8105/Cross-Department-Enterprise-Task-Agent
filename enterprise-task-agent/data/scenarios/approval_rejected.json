@@ -1,0 +1,14 @@
+{
+  "name": "approval_rejected",
+  "description": "Equipment external approval is rejected.",
+  "replace": {
+    "approvals": {
+      "equipment": {
+        "status": "rejected",
+        "required_approver_role": "DIRECTOR",
+        "approver_id": null,
+        "source": "external_fixture"
+      }
+    }
+  }
+}

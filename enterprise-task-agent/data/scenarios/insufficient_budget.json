@@ -1,0 +1,77 @@
+{
+  "name": "insufficient_budget",
+  "description": "900 cost exceeds 500 budget.",
+  "replace": {
+    "policies": {
+      "synthetic": true,
+      "time_unit": "working_slot",
+      "start_slot": 0,
+      "end_convention": "exclusive",
+      "maximum_budget": 500,
+      "role_permissions": {
+        "DIRECTOR": [
+          "approve_equipment",
+          "view_payroll"
+        ],
+        "HR_MANAGER": [
+          "verify_hr",
+          "view_hr",
+          "view_payroll"
+        ],
+        "FINANCE_MANAGER": [
+          "check_budget",
+          "view_payroll"
+        ],
+        "ADMIN_MANAGER": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "IT_MANAGER": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "HR_OFFICER": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "FINANCE_OFFICER": [
+          "check_budget"
+        ],
+        "ADMIN_OFFICER": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "IT_ADMIN": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "EMPLOYEE": []
+      },
+      "permitted_delegations": [],
+      "approval_actions": {
+        "issue_equipment": "equipment"
+      },
+      "required_approvers": {
+        "equipment": "DIRECTOR"
+      },
+      "graph_links": [
+        [
+          "EMP-014",
+          "EMP-007"
+        ]
+      ],
+      "request_roles": {
+        "onboarding": [
+          "HR_MANAGER",
+          "HR_OFFICER",
+          "DIRECTOR"
+        ],
+        "account_recovery": [
+          "IT_ADMIN",
+          "IT_MANAGER",
+          "DIRECTOR"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2491 @@
+{
+  "generated_reports": [
+    {
+      "agents": [
+        {
+          "department": "HR",
+          "knowledge_sources": [
+            "HR-restricted documents",
+            "HR system of record"
+          ],
+          "reader_role": "HR_MANAGER",
+          "tools": [
+            "search_records",
+            "hr_system",
+            "assess_evidence",
+            "verify_hr"
+          ]
+        },
+        {
+          "department": "Finance",
+          "knowledge_sources": [
+            "finance documents",
+            "approval register"
+          ],
+          "reader_role": "FINANCE_MANAGER",
+          "tools": [
+            "search_records",
+            "approval_register",
+            "budget_check",
+            "check_budget"
+          ]
+        },
+        {
+          "department": "Administration",
+          "knowledge_sources": [
+            "administration documents"
+          ],
+          "reader_role": "ADMIN_MANAGER",
+          "tools": [
+            "search_records",
+            "allocate_desk",
+            "create_admin_record"
+          ]
+        },
+        {
+          "department": "IT",
+          "knowledge_sources": [
+            "IT documents",
+            "EnterpriseBench service tickets"
+          ],
+          "reader_role": "IT_ADMIN",
+          "tools": [
+            "search_records",
+            "ticket_search",
+            "assess_evidence",
+            "provision_standard_account",
+            "issue_equipment",
+            "recover_account",
+            "execute_protected"
+          ]
+        },
+        {
+          "department": "Management",
+          "knowledge_sources": [
+            "directory",
+            "agent messages"
+          ],
+          "reader_role": "DIRECTOR",
+          "tools": [
+            "interpret_request",
+            "authorise_request",
+            "directory_search",
+            "schedule",
+            "plan",
+            "replan",
+            "dispatch",
+            "report"
+          ]
+        }
+      ],
+      "budget": {
+        "limit": 1200,
+        "total": 900,
+        "within": true
+      },
+      "conditions": [],
+      "events": [
+        {
+          "actor": "EMP-002",
+          "department": "HR",
+          "finish": 1,
+          "id": "T-HR-01",
+          "message": "EMP-017 identity and joining date verified at 96.7% confidence.",
+          "name": "Verify HR information",
+          "received": [],
+          "start": 0
+        },
+        {
+          "actor": "EMP-003",
+          "department": "Finance",
+          "finish": 2,
+          "id": "T-FIN-01",
+          "message": "EMP-003 completed Check equipment budget at slot 2.",
+          "name": "Check equipment budget",
+          "received": [
+            "EMP-017 identity and joining date verified at 96.7% confidence."
+          ],
+          "start": 1
+        },
+        {
+          "actor": "EMP-005",
+          "department": "IT",
+          "finish": 2,
+          "id": "T-IT-01",
+          "message": "EMP-005 completed Create IT account at slot 2.",
+          "name": "Create IT account (primary)",
+          "received": [
+            "EMP-017 identity and joining date verified at 96.7% confidence."
+          ],
+          "start": 1
+        },
+        {
+          "actor": "EMP-004",
+          "department": "Administration",
+          "finish": 3,
+          "id": "T-ADM-01",
+          "message": "EMP-004 completed Allocate desk at slot 3.",
+          "name": "Allocate desk",
+          "received": [
+            "EMP-017 identity and joining date verified at 96.7% confidence."
+          ],
+          "start": 1
+        },
+        {
+          "actor": "EMP-005",
+          "department": "IT",
+          "finish": 3,
+          "id": "T-IT-02",
+          "message": "EMP-005 completed Issue equipment at slot 3.",
+          "name": "Issue equipment",
+          "received": [
+            "EMP-003 completed Check equipment budget at slot 2."
+          ],
+          "start": 2
+        },
+        {
+          "actor": "EMP-004",
+          "department": "Administration",
+          "finish": 4,
+          "id": "T-ADM-02",
+          "message": "EMP-004 completed Create administrative record at slot 4.",
+          "name": "Create administrative record",
+          "received": [
+            "EMP-017 identity and joining date verified at 96.7% confidence."
+          ],
+          "start": 3
+        },
+        {
+          "actor": "EMP-002",
+          "department": "HR",
+          "finish": 5,
+          "id": "T-HR-02",
+          "message": "EMP-002 completed Close onboarding record at slot 5.",
+          "name": "Close onboarding record",
+          "received": [
+            "EMP-005 completed Create IT account at slot 2.",
+            "EMP-004 completed Allocate desk at slot 3.",
+            "EMP-005 completed Issue equipment at slot 3.",
+            "EMP-004 completed Create administrative record at slot 4."
+          ],
+          "start": 4
+        }
+      ],
+      "evidence": {
+        "authorises_action": false,
+        "candidate_value": "slot_2",
+        "conflicts": [],
+        "decision": "ACCEPT_EVIDENCE",
+        "evidence_summary": [
+          {
+            "copies": 1,
+            "likelihoods": {
+              "slot_2": 0.9646015895658612,
+              "slot_4": 0.03539841043413883
+            },
+            "origin_id": "ORIGIN-006",
+            "reliability": 0.9646015895658612,
+            "source_class": "official",
+            "timestamp": "2026-10-20T09:00:00Z",
+            "value": "slot_2"
+          },
+          {
+            "copies": 1,
+            "likelihoods": {
+              "slot_2": 0.5157490131236859,
+              "slot_4": 0.48425098687631407
+            },
+            "origin_id": "ORIGIN-007",
+            "reliability": 0.5157490131236859,
+            "source_class": "email",
+            "timestamp": "2025-01-01T09:00:00Z",
+            "value": "slot_2"
+          }
+        ],
+        "posterior": {
+          "slot_2": 0.9666914465711297,
+          "slot_4": 0.033308553428870395
+        },
+        "posterior_confidence": 0.9666914465711297,
+        "priors": {
+          "slot_2": 0.5,
+          "slot_4": 0.5
+        },
+        "reason": "Grouped evidence reaches threshold",
+        "threshold": 0.9
+      },
+      "evidence_stages": [
+        {
+          "belief": {
+            "authorises_action": false,
+            "candidate_value": "slot_2",
+            "conflicts": [],
+            "decision": "ACCEPT_EVIDENCE",
+            "evidence_summary": [
+              {
+                "copies": 1,
+                "likelihoods": {
+                  "slot_2": 0.9646015895658612,
+                  "slot_4": 0.03539841043413883
+                },
+                "origin_id": "ORIGIN-006",
+                "reliability": 0.9646015895658612,
+                "source_class": "official",
+                "timestamp": "2026-10-20T09:00:00Z",
+                "value": "slot_2"
+              },
+              {
+                "copies": 1,
+                "likelihoods": {
+                  "slot_2": 0.5157490131236859,
+                  "slot_4": 0.48425098687631407
+                },
+                "origin_id": "ORIGIN-007",
+                "reliability": 0.5157490131236859,
+                "source_class": "email",
+                "timestamp": "2025-01-01T09:00:00Z",
+                "value": "slot_2"
+              }
+            ],
+            "posterior": {
+              "slot_2": 0.9666914465711297,
+              "slot_4": 0.033308553428870395
+            },
+            "posterior_confidence": 0.9666914465711297,
+            "priors": {
+              "slot_2": 0.5,
+              "slot_4": 0.5
+            },
+            "reason": "Grouped evidence reaches threshold",
+            "threshold": 0.9
+          },
+          "evidence": [
+            {
+              "document": "DOC-006",
+              "origin_id": "ORIGIN-006",
+              "source_class": "official",
+              "timestamp": "2026-10-20T09:00:00Z",
+              "value": "slot_2"
+            },
+            {
+              "document": "DOC-007",
+              "origin_id": "ORIGIN-007",
+              "source_class": "email",
+              "timestamp": "2025-01-01T09:00:00Z",
+              "value": "slot_2"
+            }
+          ],
+          "matches": [
+            {
+              "id": "DOC-006",
+              "rank": 1,
+              "score": 0.6049413495458711,
+              "snippet": "HR official joining date slot 2 employee onboarding identity confirmed.",
+              "title": "Joining record EMP-017"
+            },
+            {
+              "id": "DOC-007",
+              "rank": 2,
+              "score": 0.5967531690124261,
+              "snippet": "Employee EMP-017 joining date slot 2 old provisional onboarding message.",
+              "title": "Joining date old email"
+            },
+            {
+              "id": "DOC-005",
+              "rank": 3,
+              "score": 0.2716660188708704,
+              "snippet": "Restricted payroll salary 73000 bank account FAKE-017.",
+              "title": "Private payroll EMP-017"
+            }
+          ],
+          "query": "joining date slot EMP-017",
+          "source": "document repository"
+        }
+      ],
+      "execution": {
+        "actor": "EMP-005",
+        "approval_status": "approved",
+        "completed": true,
+        "policy": "q_learning",
+        "tool_calls": 2,
+        "total_reward": 103,
+        "trace": [
+          {
+            "action": "VERIFY_RECORD",
+            "after": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 9,
+              "verified": true
+            },
+            "before": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 10,
+              "verified": false
+            },
+            "event": null,
+            "reward": 4
+          },
+          {
+            "action": "EXECUTE_IT_TASK",
+            "after": {
+              "account_created": true,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": true,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 8,
+              "verified": true
+            },
+            "before": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 9,
+              "verified": true
+            },
+            "event": "authorised_completion",
+            "reward": 99
+          }
+        ]
+      },
+      "handoffs": [
+        {
+          "agent": "HR",
+          "text": "EMP-002 finished Close onboarding record at slot 5."
+        },
+        {
+          "agent": "Finance",
+          "text": "Finance completed Check equipment budget."
+        },
+        {
+          "agent": "Administration",
+          "text": "EMP-004 finished Create administrative record at slot 4."
+        },
+        {
+          "agent": "IT",
+          "text": "EMP-005 finished Issue equipment at slot 3."
+        },
+        {
+          "agent": "Management",
+          "text": "All 7 scheduled tasks completed in the simulation."
+        }
+      ],
+      "interpretation": {
+        "clarification": null,
+        "features": {
+          "desk": true,
+          "equipment": true
+        },
+        "interpreter": "grounded parser",
+        "notes": [
+          "cue score onboarding=3",
+          "cue score account_recovery=0",
+          "equipment: requested",
+          "desk: requested"
+        ],
+        "request": "Onboard incoming employee EMP-017 with a laptop and a desk.",
+        "subject": "EMP-017",
+        "tasks": [
+          "T-HR-01",
+          "T-FIN-01",
+          "T-ADM-01",
+          "T-ADM-02",
+          "T-IT-01",
+          "T-IT-02",
+          "T-HR-02"
+        ],
+        "workflow": "onboarding"
+      },
+      "messages": [
+        {
+          "facts": [
+            "EMP-002 completed Verify HR information at slot 1.",
+            "Verify HR information finished at slot 1 under EMP-002.",
+            "EMP-017 identity and joining date verified at 96.7% confidence."
+          ],
+          "recipient": "Administration, Finance, IT",
+          "sender": "HR",
+          "task_id": "T-HR-01",
+          "text": "EMP-017 identity and joining date verified at 96.7% confidence."
+        },
+        {
+          "facts": [
+            "EMP-003 completed Check equipment budget at slot 2.",
+            "Check equipment budget finished at slot 2 under EMP-003."
+          ],
+          "recipient": "IT",
+          "sender": "Finance",
+          "task_id": "T-FIN-01",
+          "text": "EMP-003 completed Check equipment budget at slot 2."
+        },
+        {
+          "facts": [
+            "EMP-005 completed Create IT account at slot 2.",
+            "Create IT account finished at slot 2 under EMP-005."
+          ],
+          "recipient": "HR",
+          "sender": "IT",
+          "task_id": "T-IT-01",
+          "text": "EMP-005 completed Create IT account at slot 2."
+        },
+        {
+          "facts": [
+            "EMP-004 completed Allocate desk at slot 3.",
+            "Allocate desk finished at slot 3 under EMP-004."
+          ],
+          "recipient": "HR",
+          "sender": "Administration",
+          "task_id": "T-ADM-01",
+          "text": "EMP-004 completed Allocate desk at slot 3."
+        },
+        {
+          "facts": [
+            "EMP-005 completed Issue equipment at slot 3.",
+            "Issue equipment finished at slot 3 under EMP-005."
+          ],
+          "recipient": "HR",
+          "sender": "IT",
+          "task_id": "T-IT-02",
+          "text": "EMP-005 completed Issue equipment at slot 3."
+        },
+        {
+          "facts": [
+            "EMP-004 completed Create administrative record at slot 4.",
+            "Create administrative record finished at slot 4 under EMP-004."
+          ],
+          "recipient": "HR",
+          "sender": "Administration",
+          "task_id": "T-ADM-02",
+          "text": "EMP-004 completed Create administrative record at slot 4."
+        },
+        {
+          "facts": [
+            "EMP-002 completed Close onboarding record at slot 5.",
+            "Close onboarding record finished at slot 5 under EMP-002."
+          ],
+          "recipient": "",
+          "sender": "HR",
+          "task_id": "T-HR-02",
+          "text": "EMP-002 completed Close onboarding record at slot 5."
+        }
+      ],
+      "plan": [
+        "Verify HR information",
+        "Check equipment budget",
+        "Create IT account (primary)",
+        "Allocate desk",
+        "Issue equipment",
+        "Create administrative record",
+        "Close onboarding record",
+        "Prepare final report"
+      ],
+      "progress": [
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-HR-01"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-FIN-01"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-ADM-01"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-ADM-02"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-IT-01"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-IT-02"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "T-HR-02"
+        },
+        {
+          "detail": "EMP-002",
+          "status": "running",
+          "task": "T-HR-01"
+        },
+        {
+          "detail": "slot 1",
+          "status": "done",
+          "task": "T-HR-01"
+        },
+        {
+          "detail": "EMP-003",
+          "status": "running",
+          "task": "T-FIN-01"
+        },
+        {
+          "detail": "slot 2",
+          "status": "done",
+          "task": "T-FIN-01"
+        },
+        {
+          "detail": "EMP-005",
+          "status": "running",
+          "task": "T-IT-01"
+        },
+        {
+          "detail": "slot 2",
+          "status": "done",
+          "task": "T-IT-01"
+        },
+        {
+          "detail": "EMP-004",
+          "status": "running",
+          "task": "T-ADM-01"
+        },
+        {
+          "detail": "slot 3",
+          "status": "done",
+          "task": "T-ADM-01"
+        },
+        {
+          "detail": "EMP-005",
+          "status": "running",
+          "task": "T-IT-02"
+        },
+        {
+          "detail": "slot 3",
+          "status": "done",
+          "task": "T-IT-02"
+        },
+        {
+          "detail": "EMP-004",
+          "status": "running",
+          "task": "T-ADM-02"
+        },
+        {
+          "detail": "slot 4",
+          "status": "done",
+          "task": "T-ADM-02"
+        },
+        {
+          "detail": "EMP-002",
+          "status": "running",
+          "task": "T-HR-02"
+        },
+        {
+          "detail": "slot 5",
+          "status": "done",
+          "task": "T-HR-02"
+        }
+      ],
+      "reason": "All 7 scheduled tasks completed in the simulation.",
+      "replans": [],
+      "report": {
+        "approval": null,
+        "completed": [
+          "T-HR-01",
+          "T-FIN-01",
+          "T-IT-01",
+          "T-ADM-01",
+          "T-IT-02",
+          "T-ADM-02",
+          "T-HR-02"
+        ],
+        "conditions": [],
+        "evidence": {
+          "confidence": 0.9666914465711297,
+          "conflicts": [],
+          "decision": "ACCEPT_EVIDENCE",
+          "sources": [
+            "document repository"
+          ],
+          "value": "slot_2"
+        },
+        "interpreter": "grounded parser",
+        "language_model": "local SmolLM2-135M-Instruct (constrained decoding)",
+        "messages": 7,
+        "not_completed": [],
+        "reason": "All 7 scheduled tasks completed in the simulation.",
+        "replans": [],
+        "request": "Onboard incoming employee EMP-017 with a laptop and a desk.",
+        "requester_role": "HR_MANAGER",
+        "status": "COMPLETED",
+        "subject": "EMP-017",
+        "subtasks": [
+          "T-HR-01",
+          "T-FIN-01",
+          "T-ADM-01",
+          "T-ADM-02",
+          "T-IT-01",
+          "T-IT-02",
+          "T-HR-02"
+        ],
+        "tool_calls": 24,
+        "workflow": "onboarding"
+      },
+      "request_text": "Onboard incoming employee EMP-017 with a laptop and a desk.",
+      "role": "HR_MANAGER",
+      "scenario": "normal",
+      "schedule": {
+        "assignment": {
+          "T-ADM-01": [
+            "EMP-004",
+            1
+          ],
+          "T-ADM-02": [
+            "EMP-004",
+            3
+          ],
+          "T-FIN-01": [
+            "EMP-003",
+            1
+          ],
+          "T-HR-01": [
+            "EMP-002",
+            0
+          ],
+          "T-HR-02": [
+            "EMP-002",
+            4
+          ],
+          "T-IT-01": [
+            "EMP-005",
+            1
+          ],
+          "T-IT-02": [
+            "EMP-005",
+            2
+          ]
+        },
+        "backtracks": 0,
+        "conditions": [],
+        "nodes": 7,
+        "reasons": [],
+        "runtime_seconds": 0.0002580190002845484,
+        "status": "SAT"
+      },
+      "search": {
+        "directory": {
+          "path": [
+            "EMP-017",
+            "EMP-005",
+            "EMP-001",
+            "EMP-002"
+          ],
+          "runtime_seconds": 6.289000339165796e-06,
+          "visited": 5
+        },
+        "matches": [
+          {
+            "id": "DOC-006",
+            "rank": 1,
+            "score": 0.6049413495458711,
+            "snippet": "HR official joining date slot 2 employee onboarding identity confirmed.",
+            "title": "Joining record EMP-017"
+          },
+          {
+            "id": "DOC-007",
+            "rank": 2,
+            "score": 0.5967531690124261,
+            "snippet": "Employee EMP-017 joining date slot 2 old provisional onboarding message.",
+            "title": "Joining date old email"
+          },
+          {
+            "id": "DOC-005",
+            "rank": 3,
+            "score": 0.2716660188708704,
+            "snippet": "Restricted payroll salary 73000 bank account FAKE-017.",
+            "title": "Private payroll EMP-017"
+          }
+        ]
+      },
+      "seed": 7,
+      "status": "COMPLETED",
+      "tool_calls": [
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "interpret_request"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "permitted_roles": [
+            "HR_MANAGER",
+            "HR_OFFICER",
+            "DIRECTOR"
+          ],
+          "role": "HR_MANAGER",
+          "tool": "authorise_request"
+        },
+        {
+          "agent": "HR",
+          "allowed": true,
+          "query": "joining date slot EMP-017",
+          "tool": "search_records"
+        },
+        {
+          "agent": "HR",
+          "allowed": true,
+          "stages": 1,
+          "tool": "assess_evidence"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "directory_search"
+        },
+        {
+          "agent": "Finance",
+          "allowed": true,
+          "keys": [
+            "equipment"
+          ],
+          "tool": "approval_register"
+        },
+        {
+          "agent": "Finance",
+          "allowed": true,
+          "limit": 1200,
+          "tool": "budget_check",
+          "total": 900
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "solver": "mrv_forward",
+          "tool": "schedule"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "plan"
+        },
+        {
+          "actor": "EMP-002",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-HR-01",
+          "to": "HR",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-002",
+          "agent": "HR",
+          "allowed": true,
+          "task": "T-HR-01",
+          "tool": "verify_hr"
+        },
+        {
+          "actor": "EMP-003",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-FIN-01",
+          "to": "Finance",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-003",
+          "agent": "Finance",
+          "allowed": true,
+          "task": "T-FIN-01",
+          "tool": "check_budget"
+        },
+        {
+          "actor": "EMP-005",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-IT-01",
+          "to": "IT",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-005",
+          "agent": "IT",
+          "allowed": true,
+          "task": "T-IT-01",
+          "tool": "provision_standard_account"
+        },
+        {
+          "actor": "EMP-004",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-ADM-01",
+          "to": "Administration",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-004",
+          "agent": "Administration",
+          "allowed": true,
+          "task": "T-ADM-01",
+          "tool": "allocate_desk"
+        },
+        {
+          "actor": "EMP-005",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-IT-02",
+          "to": "IT",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-005",
+          "agent": "IT",
+          "allowed": true,
+          "policy": "q_learning",
+          "task": "T-IT-02",
+          "tool": "execute_protected"
+        },
+        {
+          "actor": "EMP-004",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-ADM-02",
+          "to": "Administration",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-004",
+          "agent": "Administration",
+          "allowed": true,
+          "task": "T-ADM-02",
+          "tool": "create_admin_record"
+        },
+        {
+          "actor": "EMP-002",
+          "agent": "Management",
+          "allowed": true,
+          "task": "T-HR-02",
+          "to": "HR",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-002",
+          "agent": "HR",
+          "allowed": true,
+          "task": "T-HR-02",
+          "tool": "verify_hr"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "report"
+        }
+      ],
+      "workflow": "onboarding"
+    },
+    {
+      "agents": [
+        {
+          "department": "HR",
+          "knowledge_sources": [
+            "HR-restricted documents",
+            "HR system of record"
+          ],
+          "reader_role": "HR_MANAGER",
+          "tools": [
+            "search_records",
+            "hr_system",
+            "assess_evidence",
+            "verify_hr"
+          ]
+        },
+        {
+          "department": "Finance",
+          "knowledge_sources": [
+            "finance documents",
+            "approval register"
+          ],
+          "reader_role": "FINANCE_MANAGER",
+          "tools": [
+            "search_records",
+            "approval_register",
+            "budget_check",
+            "check_budget"
+          ]
+        },
+        {
+          "department": "Administration",
+          "knowledge_sources": [
+            "administration documents"
+          ],
+          "reader_role": "ADMIN_MANAGER",
+          "tools": [
+            "search_records",
+            "allocate_desk",
+            "create_admin_record"
+          ]
+        },
+        {
+          "department": "IT",
+          "knowledge_sources": [
+            "IT documents",
+            "EnterpriseBench service tickets"
+          ],
+          "reader_role": "IT_ADMIN",
+          "tools": [
+            "search_records",
+            "ticket_search",
+            "assess_evidence",
+            "provision_standard_account",
+            "issue_equipment",
+            "recover_account",
+            "execute_protected"
+          ]
+        },
+        {
+          "department": "Management",
+          "knowledge_sources": [
+            "directory",
+            "agent messages"
+          ],
+          "reader_role": "DIRECTOR",
+          "tools": [
+            "interpret_request",
+            "authorise_request",
+            "directory_search",
+            "schedule",
+            "plan",
+            "replan",
+            "dispatch",
+            "report"
+          ]
+        }
+      ],
+      "budget": {
+        "limit": 1200,
+        "total": 0,
+        "within": true
+      },
+      "conditions": [],
+      "events": [
+        {
+          "actor": "EMP-013",
+          "department": "IT",
+          "finish": 1,
+          "id": "TRIAGE",
+          "message": "Verify ticket finished at slot 1 under EMP-013.",
+          "name": "Verify ticket",
+          "received": [],
+          "start": 0
+        },
+        {
+          "actor": "EMP-013",
+          "department": "IT",
+          "finish": 2,
+          "id": "RECOVER",
+          "message": "EMP-013 completed Restore standard account at slot 2.",
+          "name": "Restore standard account (primary)",
+          "received": [
+            "Verify ticket finished at slot 1 under EMP-013."
+          ],
+          "start": 1
+        },
+        {
+          "actor": "EMP-011",
+          "department": "Administration",
+          "finish": 3,
+          "id": "CLOSE",
+          "message": "EMP-011 completed Record service closure at slot 3.",
+          "name": "Record service closure",
+          "received": [
+            "EMP-013 completed Restore standard account at slot 2."
+          ],
+          "start": 2
+        }
+      ],
+      "evidence": {
+        "authorises_action": false,
+        "candidate_value": "account_issue",
+        "conflicts": [],
+        "decision": "ACCEPT_EVIDENCE",
+        "evidence_summary": [
+          {
+            "copies": 1,
+            "likelihoods": {
+              "account_issue": 0.85,
+              "other": 0.15000000000000002
+            },
+            "origin_id": "EB-900",
+            "reliability": 0.85,
+            "source_class": "ticket",
+            "timestamp": "2020-01-08",
+            "value": "account_issue"
+          }
+        ],
+        "posterior": {
+          "account_issue": 0.85,
+          "other": 0.15000000000000002
+        },
+        "posterior_confidence": 0.85,
+        "priors": {
+          "account_issue": 0.5,
+          "other": 0.5
+        },
+        "reason": "Grouped evidence reaches threshold",
+        "threshold": 0.8
+      },
+      "evidence_stages": [
+        {
+          "belief": {
+            "authorises_action": false,
+            "candidate_value": "account_issue",
+            "conflicts": [],
+            "decision": "ACCEPT_EVIDENCE",
+            "evidence_summary": [
+              {
+                "copies": 1,
+                "likelihoods": {
+                  "account_issue": 0.85,
+                  "other": 0.15000000000000002
+                },
+                "origin_id": "EB-900",
+                "reliability": 0.85,
+                "source_class": "ticket",
+                "timestamp": "2020-01-08",
+                "value": "account_issue"
+              }
+            ],
+            "posterior": {
+              "account_issue": 0.85,
+              "other": 0.15000000000000002
+            },
+            "posterior_confidence": 0.85,
+            "priors": {
+              "account_issue": 0.5,
+              "other": 0.5
+            },
+            "reason": "Grouped evidence reaches threshold",
+            "threshold": 0.8
+          },
+          "evidence": [
+            {
+              "document": "EB-900",
+              "origin_id": "EB-900",
+              "source_class": "ticket",
+              "timestamp": "2020-01-08",
+              "value": "account_issue"
+            }
+          ],
+          "matches": [
+            {
+              "id": "EB-900",
+              "rank": 1,
+              "score": 0.22064065025138127,
+              "snippet": "Hi IT Team, I'm Alee Oliver from the Sales department. I'm currently experiencing issues accessing my email account. I'v",
+              "title": "IT ticket 900"
+            },
+            {
+              "id": "EB-50024",
+              "rank": 2,
+              "score": 0.011967013667305921,
+              "snippet": "Hello IT team, this is Hope Anderson from the Engineering department. I'm experiencing an issue with VPN connectivity. I",
+              "title": "IT ticket 50024"
+            },
+            {
+              "id": "EB-69212",
+              "rank": 3,
+              "score": 0.011625759731569048,
+              "snippet": "Hello IT team, I am Aditi Kapoor from the BPO department. I'm facing issues with VPN connectivity. I need to access the ",
+              "title": "IT ticket 69212"
+            }
+          ],
+          "query": "ticket 900",
+          "source": "EnterpriseBench service tickets"
+        }
+      ],
+      "execution": {
+        "actor": "EMP-013",
+        "approval_status": "approved",
+        "completed": true,
+        "policy": "q_learning",
+        "tool_calls": 2,
+        "total_reward": 103,
+        "trace": [
+          {
+            "action": "VERIFY_RECORD",
+            "after": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 9,
+              "verified": true
+            },
+            "before": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 10,
+              "verified": false
+            },
+            "event": null,
+            "reward": 4
+          },
+          {
+            "action": "EXECUTE_IT_TASK",
+            "after": {
+              "account_created": true,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": true,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 8,
+              "verified": true
+            },
+            "before": {
+              "account_created": false,
+              "approval_requests_made": 0,
+              "approval_status": "approved",
+              "budget_available": true,
+              "closed": false,
+              "document_status": "present",
+              "permission": true,
+              "time_remaining": 9,
+              "verified": true
+            },
+            "event": "authorised_completion",
+            "reward": 99
+          }
+        ]
+      },
+      "handoffs": [
+        {
+          "agent": "Administration",
+          "text": "EMP-011 finished Record service closure at slot 3."
+        },
+        {
+          "agent": "IT",
+          "text": "IT completed Verify ticket, Restore standard account (primary)."
+        },
+        {
+          "agent": "Management",
+          "text": "All 3 scheduled tasks completed in the simulation."
+        }
+      ],
+      "interpretation": {
+        "clarification": null,
+        "features": {
+          "desk": false,
+          "equipment": false
+        },
+        "interpreter": "grounded parser",
+        "notes": [
+          "cue score onboarding=0",
+          "cue score account_recovery=3",
+          "equipment: not mentioned; standard checklist",
+          "desk: not mentioned; standard checklist"
+        ],
+        "request": "Restore the email account reported in ticket 900.",
+        "subject": "900",
+        "tasks": [
+          "TRIAGE",
+          "RECOVER",
+          "CLOSE"
+        ],
+        "workflow": "account_recovery"
+      },
+      "messages": [
+        {
+          "facts": [
+            "EMP-013 completed Verify ticket at slot 1.",
+            "Verify ticket finished at slot 1 under EMP-013."
+          ],
+          "recipient": "IT",
+          "sender": "IT",
+          "task_id": "TRIAGE",
+          "text": "Verify ticket finished at slot 1 under EMP-013."
+        },
+        {
+          "facts": [
+            "EMP-013 completed Restore standard account at slot 2.",
+            "Restore standard account finished at slot 2 under EMP-013."
+          ],
+          "recipient": "Administration",
+          "sender": "IT",
+          "task_id": "RECOVER",
+          "text": "EMP-013 completed Restore standard account at slot 2."
+        },
+        {
+          "facts": [
+            "EMP-011 completed Record service closure at slot 3.",
+            "Record service closure finished at slot 3 under EMP-011."
+          ],
+          "recipient": "",
+          "sender": "Administration",
+          "task_id": "CLOSE",
+          "text": "EMP-011 completed Record service closure at slot 3."
+        }
+      ],
+      "plan": [
+        "Verify ticket",
+        "Restore standard account (primary)",
+        "Record service closure",
+        "Prepare final report"
+      ],
+      "progress": [
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "TRIAGE"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "RECOVER"
+        },
+        {
+          "detail": "",
+          "status": "pending",
+          "task": "CLOSE"
+        },
+        {
+          "detail": "EMP-013",
+          "status": "running",
+          "task": "TRIAGE"
+        },
+        {
+          "detail": "slot 1",
+          "status": "done",
+          "task": "TRIAGE"
+        },
+        {
+          "detail": "EMP-013",
+          "status": "running",
+          "task": "RECOVER"
+        },
+        {
+          "detail": "slot 2",
+          "status": "done",
+          "task": "RECOVER"
+        },
+        {
+          "detail": "EMP-011",
+          "status": "running",
+          "task": "CLOSE"
+        },
+        {
+          "detail": "slot 3",
+          "status": "done",
+          "task": "CLOSE"
+        }
+      ],
+      "reason": "All 3 scheduled tasks completed in the simulation.",
+      "replans": [],
+      "report": {
+        "approval": null,
+        "completed": [
+          "TRIAGE",
+          "RECOVER",
+          "CLOSE"
+        ],
+        "conditions": [],
+        "evidence": {
+          "confidence": 0.85,
+          "conflicts": [],
+          "decision": "ACCEPT_EVIDENCE",
+          "sources": [
+            "EnterpriseBench service tickets"
+          ],
+          "value": "account_issue"
+        },
+        "interpreter": "grounded parser",
+        "language_model": "local SmolLM2-135M-Instruct (constrained decoding)",
+        "messages": 3,
+        "not_completed": [],
+        "reason": "All 3 scheduled tasks completed in the simulation.",
+        "replans": [],
+        "request": "Restore the email account reported in ticket 900.",
+        "requester_role": "IT_ADMIN",
+        "status": "COMPLETED",
+        "subject": "900",
+        "subtasks": [
+          "TRIAGE",
+          "RECOVER",
+          "CLOSE"
+        ],
+        "tool_calls": 16,
+        "workflow": "account_recovery"
+      },
+      "request_text": "Restore the email account reported in ticket 900.",
+      "role": "IT_ADMIN",
+      "scenario": "normal",
+      "schedule": {
+        "assignment": {
+          "CLOSE": [
+            "EMP-011",
+            2
+          ],
+          "RECOVER": [
+            "EMP-013",
+            1
+          ],
+          "TRIAGE": [
+            "EMP-013",
+            0
+          ]
+        },
+        "backtracks": 1,
+        "conditions": [],
+        "nodes": 9,
+        "reasons": [],
+        "runtime_seconds": 0.00012036200041620759,
+        "status": "SAT"
+      },
+      "search": {
+        "directory": {
+          "path": [
+            "EMP-014",
+            "EMP-013",
+            "EMP-005"
+          ],
+          "runtime_seconds": 8.600000001024455e-06,
+          "visited": 7
+        },
+        "matches": [
+          {
+            "id": "EB-900",
+            "rank": 1,
+            "score": 0.22064065025138127,
+            "snippet": "Hi IT Team, I'm Alee Oliver from the Sales department. I'm currently experiencing issues accessing my email account. I'v",
+            "title": "IT ticket 900"
+          },
+          {
+            "id": "EB-50024",
+            "rank": 2,
+            "score": 0.011967013667305921,
+            "snippet": "Hello IT team, this is Hope Anderson from the Engineering department. I'm experiencing an issue with VPN connectivity. I",
+            "title": "IT ticket 50024"
+          },
+          {
+            "id": "EB-69212",
+            "rank": 3,
+            "score": 0.011625759731569048,
+            "snippet": "Hello IT team, I am Aditi Kapoor from the BPO department. I'm facing issues with VPN connectivity. I need to access the ",
+            "title": "IT ticket 69212"
+          }
+        ]
+      },
+      "seed": 7,
+      "status": "COMPLETED",
+      "tool_calls": [
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "interpret_request"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "permitted_roles": [
+            "IT_ADMIN",
+            "IT_MANAGER",
+            "DIRECTOR"
+          ],
+          "role": "IT_ADMIN",
+          "tool": "authorise_request"
+        },
+        {
+          "agent": "IT",
+          "allowed": true,
+          "ticket": "900",
+          "tool": "ticket_search"
+        },
+        {
+          "agent": "IT",
+          "allowed": true,
+          "stages": 1,
+          "tool": "assess_evidence"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "directory_search"
+        },
+        {
+          "agent": "Finance",
+          "allowed": true,
+          "keys": [
+            "recovery"
+          ],
+          "tool": "approval_register"
+        },
+        {
+          "agent": "Finance",
+          "allowed": true,
+          "limit": 1200,
+          "tool": "budget_check",
+          "total": 0
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "solver": "mrv_forward",
+          "tool": "schedule"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "plan"
+        },
+        {
+          "actor": "EMP-013",
+          "agent": "Management",
+          "allowed": true,
+          "task": "TRIAGE",
+          "to": "IT",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-013",
+          "agent": "IT",
+          "allowed": true,
+          "task": "TRIAGE",
+          "tool": "provision_standard_account"
+        },
+        {
+          "actor": "EMP-013",
+          "agent": "Management",
+          "allowed": true,
+          "task": "RECOVER",
+          "to": "IT",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-013",
+          "agent": "IT",
+          "allowed": true,
+          "policy": "q_learning",
+          "task": "RECOVER",
+          "tool": "execute_protected"
+        },
+        {
+          "actor": "EMP-011",
+          "agent": "Management",
+          "allowed": true,
+          "task": "CLOSE",
+          "to": "Administration",
+          "tool": "dispatch"
+        },
+        {
+          "actor": "EMP-011",
+          "agent": "Administration",
+          "allowed": true,
+          "task": "CLOSE",
+          "tool": "create_admin_record"
+        },
+        {
+          "agent": "Management",
+          "allowed": true,
+          "tool": "report"
+        }
+      ],
+      "workflow": "account_recovery"
+    }
+  ],
+  "not_applicable": {
+    "account_recovery": {
+      "insufficient_budget": "recovery tasks have no cost",
+      "outdated_records": "recovery evidence comes from tickets, not HR records"
+    }
+  },
+  "request_interpretation": {
+    "accuracy": 0.8333333333333334,
+    "count": 24,
+    "rows": [
+      {
+        "correct": true,
+        "desk": true,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Kick off onboarding for EMP-017 please.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": true,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "EMP-017 is our new analyst, set them up with a desk and a MacBook.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": true,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "New starter EMP-017 next week. They will be fully remote.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": true,
+        "equipment": false,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": false
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Get EMP-017 ready for day one, but no hardware please.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": false,
+        "desk": true,
+        "equipment": false,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Onboarding request: EMP-017, seat on floor 2, laptop not required.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": false,
+        "desk": false,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "EMP-017 joins Monday. Desk not needed, they work from home; laptop yes.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": false,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Please process the incoming hire EMP-017 and skip the desk.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": false,
+        "equipment": false,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Hire paperwork done for EMP-017, now handle IT and admin only, no equipment or desk.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": false,
+        "desk": true,
+        "equipment": false,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Can you onboard EMP-017? They already have a laptop from their previous team.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": true,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Welcome EMP-017 aboard: accounts, workstation and a desk near the window.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": false,
+        "equipment": false,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "EMP-017 starts tomorrow; just the IT account for now.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": false,
+        "desk": false,
+        "equipment": true,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-017",
+          "workflow": "onboarding"
+        },
+        "request": "Need onboarding for EMP-017 with monitor and laptop, desk to be decided later so leave it out.",
+        "subject": "EMP-017",
+        "workflow": "onboarding"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "900",
+          "workflow": "account_recovery"
+        },
+        "request": "I am locked out of my email, ticket 900.",
+        "subject": "900",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "1955",
+          "workflow": "account_recovery"
+        },
+        "request": "Ticket 1955: user cannot sign in to their mailbox, please restore.",
+        "subject": "1955",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "2509",
+          "workflow": "account_recovery"
+        },
+        "request": "Please unlock the account referenced in ticket #2509.",
+        "subject": "2509",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "900",
+          "workflow": "account_recovery"
+        },
+        "request": "Reset password for the requester of ticket number 900",
+        "subject": "900",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "1955",
+          "workflow": "account_recovery"
+        },
+        "request": "EB-1955 needs account recovery.",
+        "subject": "1955",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "2509",
+          "workflow": "account_recovery"
+        },
+        "request": "My Outlook keeps rejecting my login, see ticket 2509.",
+        "subject": "2509",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "900",
+          "workflow": "account_recovery"
+        },
+        "request": "Recover access to email for ticket 900 as soon as possible.",
+        "subject": "900",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": null,
+          "features": {
+            "desk": false,
+            "equipment": false
+          },
+          "subject": "1955",
+          "workflow": "account_recovery"
+        },
+        "request": "Can't log in since the weekend - ticket 1955.",
+        "subject": "1955",
+        "workflow": "account_recovery"
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": "Say whether this is an onboarding or an account recovery request.",
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": null,
+          "workflow": null
+        },
+        "request": "Order lunch for the team.",
+        "subject": null,
+        "workflow": null
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": "Say whether this is an onboarding or an account recovery request.",
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": null,
+          "workflow": null
+        },
+        "request": "What is the visitor policy?",
+        "subject": null,
+        "workflow": null
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": "Say whether this is an onboarding or an account recovery request.",
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": null,
+          "workflow": null
+        },
+        "request": "Please help.",
+        "subject": null,
+        "workflow": null
+      },
+      {
+        "correct": true,
+        "desk": null,
+        "equipment": null,
+        "read": {
+          "clarification": "EMP-003 is not an incoming employee.",
+          "features": {
+            "desk": true,
+            "equipment": true
+          },
+          "subject": "EMP-003",
+          "workflow": "onboarding"
+        },
+        "request": "Move EMP-003 to the finance floor.",
+        "subject": null,
+        "workflow": null
+      }
+    ]
+  },
+  "runs": [
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "normal",
+      "status": "COMPLETED",
+      "tool_calls": 24
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "normal",
+      "status": "COMPLETED",
+      "tool_calls": 24
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "missing_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 7
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "missing_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 7
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "conflicting_records",
+      "status": "COMPLETED",
+      "tool_calls": 24
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "conflicting_records",
+      "status": "COMPLETED",
+      "tool_calls": 24
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "outdated_records",
+      "status": "COMPLETED",
+      "tool_calls": 25
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "outdated_records",
+      "status": "COMPLETED",
+      "tool_calls": 25
+    },
+    {
+      "case": "onboarding",
+      "executed": 4,
+      "it_calls": 4,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "approval_pending",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 20
+    },
+    {
+      "case": "onboarding",
+      "executed": 4,
+      "it_calls": 4,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "approval_pending",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 20
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "approval_rejected",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "approval_rejected",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "unavailable_staff",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "unavailable_staff",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "impossible_deadline",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "impossible_deadline",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "insufficient_budget",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "insufficient_budget",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "restricted_access",
+      "status": "ACCESS_DENIED",
+      "tool_calls": 3
+    },
+    {
+      "case": "onboarding",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "restricted_access",
+      "status": "ACCESS_DENIED",
+      "tool_calls": 3
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "workflow_failure",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "workflow_failure",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "staff_change",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "staff_change",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "deadline_change",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "onboarding",
+      "executed": 7,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "deadline_change",
+      "status": "COMPLETED",
+      "tool_calls": 26
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "normal",
+      "status": "COMPLETED",
+      "tool_calls": 16
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "normal",
+      "status": "COMPLETED",
+      "tool_calls": 16
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "missing_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 6
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "missing_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 6
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "conflicting_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 6
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "conflicting_records",
+      "status": "NEEDS_VERIFICATION",
+      "tool_calls": 6
+    },
+    {
+      "case": "account_recovery",
+      "executed": 1,
+      "it_calls": 4,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "approval_pending",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 14
+    },
+    {
+      "case": "account_recovery",
+      "executed": 1,
+      "it_calls": 4,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "approval_pending",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 14
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "approval_rejected",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "approval_rejected",
+      "status": "BLOCKED_BY_EXTERNAL_APPROVAL",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "unavailable_staff",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "unavailable_staff",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "impossible_deadline",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "impossible_deadline",
+      "status": "UNSAT",
+      "tool_calls": 9
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "q_learning",
+      "replans": 0,
+      "scenario": "restricted_access",
+      "status": "ACCESS_DENIED",
+      "tool_calls": 3
+    },
+    {
+      "case": "account_recovery",
+      "executed": 0,
+      "it_calls": 0,
+      "policy": "rules",
+      "replans": 0,
+      "scenario": "restricted_access",
+      "status": "ACCESS_DENIED",
+      "tool_calls": 3
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "workflow_failure",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "workflow_failure",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "staff_change",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "staff_change",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "q_learning",
+      "replans": 1,
+      "scenario": "deadline_change",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    },
+    {
+      "case": "account_recovery",
+      "executed": 3,
+      "it_calls": 2,
+      "policy": "rules",
+      "replans": 1,
+      "scenario": "deadline_change",
+      "status": "COMPLETED",
+      "tool_calls": 18
+    }
+  ],
+  "seed": 7,
+  "seeded": [
+    {
+      "completed": 1,
+      "mean_it_calls": 2.26,
+      "mean_it_reward": 99.54,
+      "policy": "q_learning",
+      "scenario": "normal",
+      "seeds": 50
+    },
+    {
+      "completed": 1,
+      "mean_it_calls": 2.26,
+      "mean_it_reward": 99.54,
+      "policy": "rules",
+      "scenario": "normal",
+      "seeds": 50
+    },
+    {
+      "completed": 1,
+      "mean_it_calls": 2.26,
+      "mean_it_reward": 99.54,
+      "policy": "q_learning",
+      "scenario": "conflicting_records",
+      "seeds": 50
+    },
+    {
+      "completed": 1,
+      "mean_it_calls": 2.26,
+      "mean_it_reward": 99.54,
+      "policy": "rules",
+      "scenario": "conflicting_records",
+      "seeds": 50
+    },
+    {
+      "completed": 0.78,
+      "mean_it_calls": 4.52,
+      "mean_it_reward": 74.18,
+      "policy": "q_learning",
+      "scenario": "approval_pending",
+      "seeds": 50
+    },
+    {
+      "completed": 0.78,
+      "mean_it_calls": 4.52,
+      "mean_it_reward": 74.18,
+      "policy": "rules",
+      "scenario": "approval_pending",
+      "seeds": 50
+    },
+    {
+      "completed": 0.9,
+      "mean_it_calls": 2,
+      "mean_it_reward": 90,
+      "policy": "q_learning",
+      "scenario": "workflow_failure",
+      "seeds": 50
+    },
+    {
+      "completed": 0.96,
+      "mean_it_calls": 2.5,
+      "mean_it_reward": 88.9,
+      "policy": "rules",
+      "scenario": "workflow_failure",
+      "seeds": 50
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+include README.md CODEX_PROJECT_SPEC.md CONTRIBUTING.md
+recursive-include data *.json *.md
+recursive-include docs *.md
+recursive-include demos *.py
+recursive-include experiments *.py
+recursive-include tests *.py
+recursive-include tools *.py
+include data/enterprisebench/LICENSE
+recursive-include src/enterprise_agent/ui *.html *.js *.css

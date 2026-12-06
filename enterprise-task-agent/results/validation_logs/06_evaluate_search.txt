@@ -1,0 +1,38 @@
+{
+  "graph": {
+    "bfs": {
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "edges": 2,
+      "visited": 5,
+      "mean_runtime_seconds": 2.3799800328561107e-06,
+      "repetitions": 50
+    },
+    "dfs": {
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "edges": 2,
+      "visited": 3,
+      "mean_runtime_seconds": 1.3765399307885672e-06,
+      "repetitions": 50
+    }
+  },
+  "documents": {
+    "keyword": {
+      "precision_at_3": 0.4333333333333333,
+      "recall_at_3": 0.95,
+      "access_leak_count": 0
+    },
+    "tfidf": {
+      "precision_at_3": 0.4666666666666666,
+      "recall_at_3": 1.0,
+      "access_leak_count": 0
+    }
+  }
+}

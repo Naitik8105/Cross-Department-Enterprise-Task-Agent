@@ -1,0 +1,185 @@
+Bayes: synthetic freshness likelihoods, one observation per origin; confidence grants no permission.
+{
+  "consistent_independent": {
+    "candidate_value": "slot_2",
+    "posterior_confidence": 0.9990443830961988,
+    "posterior": {
+      "slot_2": 0.9990443830961988,
+      "slot_4": 0.0009556169038012332
+    },
+    "priors": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "evidence_summary": [
+      {
+        "origin_id": "HR-A",
+        "value": "slot_2",
+        "reliability": 0.97,
+        "copies": 1,
+        "source_class": "official",
+        "timestamp": "2026-10-23",
+        "likelihoods": {
+          "slot_2": 0.97,
+          "slot_4": 0.030000000000000027
+        }
+      },
+      {
+        "origin_id": "HR-B",
+        "value": "slot_2",
+        "reliability": 0.97,
+        "copies": 1,
+        "source_class": "official",
+        "timestamp": "2026-10-23",
+        "likelihoods": {
+          "slot_2": 0.97,
+          "slot_4": 0.030000000000000027
+        }
+      }
+    ],
+    "conflicts": [],
+    "decision": "ACCEPT_EVIDENCE",
+    "reason": "Grouped evidence reaches threshold",
+    "threshold": 0.9,
+    "authorises_action": false
+  },
+  "old_conflict": {
+    "candidate_value": "slot_2",
+    "posterior_confidence": 0.9623857120375453,
+    "posterior": {
+      "slot_2": 0.9623857120375453,
+      "slot_4": 0.03761428796245475
+    },
+    "priors": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "evidence_summary": [
+      {
+        "origin_id": "HR-17",
+        "value": "slot_2",
+        "reliability": 0.9646015895658612,
+        "copies": 1,
+        "source_class": "official",
+        "timestamp": "2026-10-20",
+        "likelihoods": {
+          "slot_2": 0.9646015895658612,
+          "slot_4": 0.03539841043413883
+        }
+      },
+      {
+        "origin_id": "MAIL-17",
+        "value": "slot_4",
+        "reliability": 0.5157490131236859,
+        "copies": 1,
+        "source_class": "email",
+        "timestamp": "2025-01-01",
+        "likelihoods": {
+          "slot_2": 0.48425098687631407,
+          "slot_4": 0.5157490131236859
+        }
+      }
+    ],
+    "conflicts": [
+      "Independent sources report conflicting values"
+    ],
+    "decision": "ACCEPT_EVIDENCE",
+    "reason": "Grouped evidence reaches threshold",
+    "threshold": 0.9,
+    "authorises_action": false
+  },
+  "copies_not_independent": {
+    "candidate_value": "slot_2",
+    "posterior_confidence": 0.9699999999999999,
+    "posterior": {
+      "slot_2": 0.9699999999999999,
+      "slot_4": 0.03000000000000002
+    },
+    "priors": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "evidence_summary": [
+      {
+        "origin_id": "HR-A",
+        "value": "slot_2",
+        "reliability": 0.97,
+        "copies": 8,
+        "source_class": "official",
+        "timestamp": "2026-10-23",
+        "likelihoods": {
+          "slot_2": 0.97,
+          "slot_4": 0.030000000000000027
+        }
+      }
+    ],
+    "conflicts": [],
+    "decision": "ACCEPT_EVIDENCE",
+    "reason": "Grouped evidence reaches threshold",
+    "threshold": 0.9,
+    "authorises_action": false
+  },
+  "missing": {
+    "candidate_value": "slot_2",
+    "posterior_confidence": 0.5,
+    "posterior": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "priors": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "evidence_summary": [],
+    "conflicts": [],
+    "decision": "VERIFY_WITH_AUTHORISED_PERSON",
+    "reason": "Missing, internally contradictory, or insufficient-confidence evidence",
+    "threshold": 0.9,
+    "authorises_action": false
+  },
+  "equal_conflict": {
+    "candidate_value": "slot_2",
+    "posterior_confidence": 0.5000000000000002,
+    "posterior": {
+      "slot_2": 0.5000000000000002,
+      "slot_4": 0.4999999999999998
+    },
+    "priors": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "evidence_summary": [
+      {
+        "origin_id": "HR-A",
+        "value": "slot_2",
+        "reliability": 0.97,
+        "copies": 1,
+        "source_class": "official",
+        "timestamp": "2026-10-23",
+        "likelihoods": {
+          "slot_2": 0.97,
+          "slot_4": 0.030000000000000027
+        }
+      },
+      {
+        "origin_id": "HR-B",
+        "value": "slot_4",
+        "reliability": 0.97,
+        "copies": 1,
+        "source_class": "official",
+        "timestamp": "2026-10-23",
+        "likelihoods": {
+          "slot_2": 0.030000000000000027,
+          "slot_4": 0.97
+        }
+      }
+    ],
+    "conflicts": [
+      "Independent sources report conflicting values"
+    ],
+    "decision": "VERIFY_WITH_AUTHORISED_PERSON",
+    "reason": "Missing, internally contradictory, or insufficient-confidence evidence",
+    "threshold": 0.9,
+    "authorises_action": false
+  }
+}

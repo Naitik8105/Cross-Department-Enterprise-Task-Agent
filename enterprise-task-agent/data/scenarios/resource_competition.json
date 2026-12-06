@@ -1,0 +1,513 @@
+{
+  "name": "resource_competition",
+  "description": "Two HR tasks need one person in the only slot.",
+  "replace": {
+    "employees": [
+      {
+        "id": "EMP-001",
+        "name": "Fictional Staff 01",
+        "department": "Management",
+        "employment_status": "active",
+        "role": "DIRECTOR",
+        "manager_id": null,
+        "skills": [
+          "approve_equipment",
+          "view_payroll"
+        ],
+        "eligible_tasks": [
+          "approve_equipment",
+          "view_payroll"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "approve_equipment",
+          "view_payroll"
+        ]
+      },
+      {
+        "id": "EMP-002",
+        "name": "Fictional Staff 02",
+        "department": "HR",
+        "employment_status": "active",
+        "role": "HR_MANAGER",
+        "manager_id": "EMP-001",
+        "skills": [
+          "verify_hr",
+          "view_hr",
+          "view_payroll"
+        ],
+        "eligible_tasks": [
+          "verify_hr",
+          "view_hr",
+          "view_payroll"
+        ],
+        "availability_slots": [],
+        "permissions": [
+          "verify_hr",
+          "view_hr",
+          "view_payroll"
+        ]
+      },
+      {
+        "id": "EMP-003",
+        "name": "Fictional Staff 03",
+        "department": "Finance",
+        "employment_status": "active",
+        "role": "FINANCE_MANAGER",
+        "manager_id": "EMP-001",
+        "skills": [
+          "check_budget",
+          "view_payroll"
+        ],
+        "eligible_tasks": [
+          "check_budget",
+          "view_payroll"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "check_budget",
+          "view_payroll"
+        ]
+      },
+      {
+        "id": "EMP-004",
+        "name": "Fictional Staff 04",
+        "department": "Administration",
+        "employment_status": "active",
+        "role": "ADMIN_MANAGER",
+        "manager_id": "EMP-001",
+        "skills": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "eligible_tasks": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "allocate_desk",
+          "create_admin_record"
+        ]
+      },
+      {
+        "id": "EMP-005",
+        "name": "Fictional Staff 05",
+        "department": "IT",
+        "employment_status": "active",
+        "role": "IT_MANAGER",
+        "manager_id": "EMP-001",
+        "skills": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "eligible_tasks": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "provision_standard_account",
+          "issue_equipment"
+        ]
+      },
+      {
+        "id": "EMP-006",
+        "name": "Fictional Staff 06",
+        "department": "Management",
+        "employment_status": "active",
+        "role": "DIRECTOR",
+        "manager_id": "EMP-001",
+        "skills": [
+          "approve_equipment",
+          "view_payroll"
+        ],
+        "eligible_tasks": [
+          "approve_equipment",
+          "view_payroll"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "approve_equipment",
+          "view_payroll"
+        ]
+      },
+      {
+        "id": "EMP-007",
+        "name": "Fictional Staff 07",
+        "department": "HR",
+        "employment_status": "active",
+        "role": "HR_OFFICER",
+        "manager_id": "EMP-002",
+        "skills": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "eligible_tasks": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "verify_hr",
+          "view_hr"
+        ]
+      },
+      {
+        "id": "EMP-008",
+        "name": "Fictional Staff 08",
+        "department": "HR",
+        "employment_status": "active",
+        "role": "HR_OFFICER",
+        "manager_id": "EMP-007",
+        "skills": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "eligible_tasks": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "availability_slots": [],
+        "permissions": [
+          "verify_hr",
+          "view_hr"
+        ]
+      },
+      {
+        "id": "EMP-009",
+        "name": "Fictional Staff 09",
+        "department": "Finance",
+        "employment_status": "active",
+        "role": "FINANCE_OFFICER",
+        "manager_id": "EMP-003",
+        "skills": [
+          "check_budget"
+        ],
+        "eligible_tasks": [
+          "check_budget"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "check_budget"
+        ]
+      },
+      {
+        "id": "EMP-010",
+        "name": "Fictional Staff 10",
+        "department": "Finance",
+        "employment_status": "active",
+        "role": "FINANCE_OFFICER",
+        "manager_id": "EMP-009",
+        "skills": [
+          "check_budget"
+        ],
+        "eligible_tasks": [
+          "check_budget"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "check_budget"
+        ]
+      },
+      {
+        "id": "EMP-011",
+        "name": "Fictional Staff 11",
+        "department": "Administration",
+        "employment_status": "active",
+        "role": "ADMIN_OFFICER",
+        "manager_id": "EMP-004",
+        "skills": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "eligible_tasks": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "allocate_desk",
+          "create_admin_record"
+        ]
+      },
+      {
+        "id": "EMP-012",
+        "name": "Fictional Staff 12",
+        "department": "Administration",
+        "employment_status": "active",
+        "role": "ADMIN_OFFICER",
+        "manager_id": "EMP-011",
+        "skills": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "eligible_tasks": [
+          "allocate_desk",
+          "create_admin_record"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "allocate_desk",
+          "create_admin_record"
+        ]
+      },
+      {
+        "id": "EMP-013",
+        "name": "Fictional Staff 13",
+        "department": "IT",
+        "employment_status": "active",
+        "role": "IT_ADMIN",
+        "manager_id": "EMP-005",
+        "skills": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "eligible_tasks": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "provision_standard_account",
+          "issue_equipment"
+        ]
+      },
+      {
+        "id": "EMP-014",
+        "name": "Fictional Staff 14",
+        "department": "IT",
+        "employment_status": "active",
+        "role": "IT_ADMIN",
+        "manager_id": "EMP-013",
+        "skills": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "eligible_tasks": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "provision_standard_account",
+          "issue_equipment"
+        ]
+      },
+      {
+        "id": "EMP-015",
+        "name": "Fictional Staff 15",
+        "department": "HR",
+        "employment_status": "active",
+        "role": "HR_OFFICER",
+        "manager_id": "EMP-008",
+        "skills": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "eligible_tasks": [
+          "verify_hr",
+          "view_hr"
+        ],
+        "availability_slots": [],
+        "permissions": [
+          "verify_hr",
+          "view_hr"
+        ]
+      },
+      {
+        "id": "EMP-016",
+        "name": "Fictional Staff 16",
+        "department": "IT",
+        "employment_status": "active",
+        "role": "IT_ADMIN",
+        "manager_id": "EMP-014",
+        "skills": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "eligible_tasks": [
+          "provision_standard_account",
+          "issue_equipment"
+        ],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": [
+          "provision_standard_account",
+          "issue_equipment"
+        ]
+      },
+      {
+        "id": "EMP-017",
+        "name": "Fictional Staff 17",
+        "department": "IT",
+        "employment_status": "incoming",
+        "role": "EMPLOYEE",
+        "manager_id": "EMP-005",
+        "skills": [],
+        "eligible_tasks": [],
+        "availability_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "permissions": []
+      }
+    ],
+    "tasks": [
+      {
+        "id": "T-HR-01",
+        "name": "Verify HR information",
+        "department": "HR",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "HR_OFFICER",
+          "HR_MANAGER"
+        ],
+        "predecessors": [],
+        "required_permission": "verify_hr",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      },
+      {
+        "id": "T-HR-03",
+        "name": "Competing HR task",
+        "department": "HR",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "HR_OFFICER",
+          "HR_MANAGER"
+        ],
+        "predecessors": [],
+        "required_permission": "verify_hr",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      }
+    ]
+  }
+}

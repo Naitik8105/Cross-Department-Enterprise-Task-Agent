@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-task-agent"
+version = "0.1.0"
+description = "Multi-agent enterprise task simulator integrating search, CSP, planning, Bayesian reasoning and RL"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.7,<4", "numpy>=1.24,<3", "onnxruntime>=1.20,<2", "tokenizers>=0.20,<1"]
+
+[tool.setuptools.package-data]
+enterprise_agent = ["ui/*.html", "ui/*.js", "ui/*.css"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+# Optional Claude backend for request interpretation and agent messages (ENTERPRISE_AGENT_LLM=claude).
+claude = ["anthropic>=2,<3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

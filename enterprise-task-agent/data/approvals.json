@@ -1,0 +1,8 @@
+{
+  "equipment": {
+    "status": "approved",
+    "required_approver_role": "DIRECTOR",
+    "approver_id": "EMP-001",
+    "source": "external_fixture"
+  }
+}

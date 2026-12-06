@@ -1,0 +1,14 @@
+{
+  "name": "approval_pending",
+  "description": "Equipment external approval is pending.",
+  "replace": {
+    "approvals": {
+      "equipment": {
+        "status": "pending",
+        "required_approver_role": "DIRECTOR",
+        "approver_id": null,
+        "source": "external_fixture"
+      }
+    }
+  }
+}

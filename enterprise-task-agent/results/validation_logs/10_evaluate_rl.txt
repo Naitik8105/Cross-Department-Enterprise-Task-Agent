@@ -1,0 +1,291 @@
+{
+  "aggregate": {
+    "q_learning": {
+      "cumulative_reward": {
+        "mean": 55.446,
+        "std_across_runs": 2.316809012413409
+      },
+      "episode_length": {
+        "mean": 3.469,
+        "std_across_runs": 0.1248358922746178
+      },
+      "tool_calls": {
+        "mean": 3.469,
+        "std_across_runs": 0.1248358922746178
+      },
+      "approval_requests": {
+        "mean": 0.501,
+        "std_across_runs": 0.04140048308896892
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 0.98,
+        "std_across_runs": 0.014142135623730963
+      },
+      "truncated": {
+        "mean": 0.02,
+        "std_across_runs": 0.01414213562373095
+      },
+      "return_std_within_run": {
+        "mean": 52.1523725036577,
+        "std_across_runs": 0.6924754434116972
+      },
+      "completion_percentage": {
+        "mean": 61.0,
+        "std_across_runs": 2.588435821108959
+      }
+    },
+    "rules": {
+      "cumulative_reward": {
+        "mean": 56.203,
+        "std_across_runs": 2.943312079953466
+      },
+      "episode_length": {
+        "mean": 3.587,
+        "std_across_runs": 0.12217200988769888
+      },
+      "tool_calls": {
+        "mean": 3.587,
+        "std_across_runs": 0.12217200988769888
+      },
+      "approval_requests": {
+        "mean": 0.515,
+        "std_across_runs": 0.04438468204234431
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 1,
+        "std_across_runs": 0.0
+      },
+      "truncated": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "return_std_within_run": {
+        "mean": 51.362214639477216,
+        "std_across_runs": 1.43304303085163
+      },
+      "completion_percentage": {
+        "mean": 62.0,
+        "std_across_runs": 3.0659419433511803
+      }
+    },
+    "optimal": {
+      "cumulative_reward": {
+        "mean": 56.451,
+        "std_across_runs": 2.874243204741032
+      },
+      "episode_length": {
+        "mean": 3.584,
+        "std_across_runs": 0.12764795337176388
+      },
+      "tool_calls": {
+        "mean": 3.584,
+        "std_across_runs": 0.12764795337176388
+      },
+      "approval_requests": {
+        "mean": 0.535,
+        "std_across_runs": 0.03701351104664349
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 0.944,
+        "std_across_runs": 0.013564659966250503
+      },
+      "truncated": {
+        "mean": 0.056,
+        "std_across_runs": 0.013564659966250534
+      },
+      "return_std_within_run": {
+        "mean": 51.08379990948333,
+        "std_across_runs": 1.4013250186415878
+      },
+      "completion_percentage": {
+        "mean": 62.0,
+        "std_across_runs": 3.0659419433511803
+      }
+    }
+  },
+  "shifted_environment": {
+    "q_learning": {
+      "cumulative_reward": {
+        "mean": 23.281,
+        "std_across_runs": 2.164082715609549
+      },
+      "episode_length": {
+        "mean": 1.914,
+        "std_across_runs": 0.0423556371690947
+      },
+      "tool_calls": {
+        "mean": 1.914,
+        "std_across_runs": 0.0423556371690947
+      },
+      "approval_requests": {
+        "mean": 0.243,
+        "std_across_runs": 0.01860107523773828
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 0.981,
+        "std_across_runs": 0.014628738838327807
+      },
+      "truncated": {
+        "mean": 0.019,
+        "std_across_runs": 0.014628738838327793
+      },
+      "return_std_within_run": {
+        "mean": 48.71603093807287,
+        "std_across_runs": 1.1247731507851417
+      },
+      "completion_percentage": {
+        "mean": 27.8,
+        "std_across_runs": 2.1354156504062622
+      }
+    },
+    "rules": {
+      "cumulative_reward": {
+        "mean": -8.654,
+        "std_across_runs": 4.419622608323023
+      },
+      "episode_length": {
+        "mean": 4.939,
+        "std_across_runs": 0.21455535416297591
+      },
+      "tool_calls": {
+        "mean": 4.939,
+        "std_across_runs": 0.21455535416297591
+      },
+      "approval_requests": {
+        "mean": 0.366,
+        "std_across_runs": 0.04066939881532551
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 1,
+        "std_across_runs": 0.0
+      },
+      "truncated": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "return_std_within_run": {
+        "mean": 105.16107565966286,
+        "std_across_runs": 2.800604595915849
+      },
+      "completion_percentage": {
+        "mean": 43.3,
+        "std_across_runs": 2.4617067250182343
+      }
+    },
+    "optimal": {
+      "cumulative_reward": {
+        "mean": 23.284,
+        "std_across_runs": 2.151493434802905
+      },
+      "episode_length": {
+        "mean": 1.921,
+        "std_across_runs": 0.04705316142407435
+      },
+      "tool_calls": {
+        "mean": 1.921,
+        "std_across_runs": 0.04705316142407435
+      },
+      "approval_requests": {
+        "mean": 0.246,
+        "std_across_runs": 0.01933907960581372
+      },
+      "invalid_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "unauthorised_attempts": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "policy_violations": {
+        "mean": 0,
+        "std_across_runs": 0.0
+      },
+      "terminated": {
+        "mean": 0.978,
+        "std_across_runs": 0.012489995996796807
+      },
+      "truncated": {
+        "mean": 0.022,
+        "std_across_runs": 0.012489995996796796
+      },
+      "return_std_within_run": {
+        "mean": 48.7208401178404,
+        "std_across_runs": 1.1437474423284413
+      },
+      "completion_percentage": {
+        "mean": 27.8,
+        "std_across_runs": 2.1354156504062622
+      }
+    }
+  },
+  "episodes_per_training_run": 40000,
+  "evaluation_episodes_per_run": 200,
+  "seeds": [
+    17,
+    29,
+    41,
+    53,
+    67
+  ]
+}

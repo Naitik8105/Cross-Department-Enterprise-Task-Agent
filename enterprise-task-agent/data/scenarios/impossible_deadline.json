@@ -1,0 +1,136 @@
+{
+  "name": "impossible_deadline",
+  "description": "Dependent tasks cannot all finish by exclusive slot 1.",
+  "replace": {
+    "tasks": [
+      {
+        "id": "T-HR-01",
+        "name": "Verify HR information",
+        "department": "HR",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "HR_OFFICER",
+          "HR_MANAGER"
+        ],
+        "predecessors": [],
+        "required_permission": "verify_hr",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      },
+      {
+        "id": "T-FIN-01",
+        "name": "Check equipment budget",
+        "department": "Finance",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "FINANCE_OFFICER",
+          "FINANCE_MANAGER"
+        ],
+        "predecessors": [
+          "T-HR-01"
+        ],
+        "required_permission": "check_budget",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": "equipment"
+      },
+      {
+        "id": "T-ADM-01",
+        "name": "Allocate desk",
+        "department": "Administration",
+        "duration_slots": 2,
+        "eligible_roles": [
+          "ADMIN_OFFICER",
+          "ADMIN_MANAGER"
+        ],
+        "predecessors": [
+          "T-HR-01"
+        ],
+        "required_permission": "allocate_desk",
+        "approval_key": null,
+        "cost": 100,
+        "deadline_slot": 1,
+        "feature": "desk"
+      },
+      {
+        "id": "T-ADM-02",
+        "name": "Create administrative record",
+        "department": "Administration",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "ADMIN_OFFICER",
+          "ADMIN_MANAGER"
+        ],
+        "predecessors": [
+          "T-HR-01"
+        ],
+        "required_permission": "create_admin_record",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      },
+      {
+        "id": "T-IT-01",
+        "name": "Create IT account",
+        "department": "IT",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "IT_ADMIN",
+          "IT_MANAGER"
+        ],
+        "predecessors": [
+          "T-HR-01"
+        ],
+        "required_permission": "provision_standard_account",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      },
+      {
+        "id": "T-IT-02",
+        "name": "Issue equipment",
+        "department": "IT",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "IT_ADMIN",
+          "IT_MANAGER"
+        ],
+        "predecessors": [
+          "T-FIN-01"
+        ],
+        "required_permission": "issue_equipment",
+        "approval_key": "equipment",
+        "cost": 800,
+        "deadline_slot": 1,
+        "feature": "equipment"
+      },
+      {
+        "id": "T-HR-02",
+        "name": "Close onboarding record",
+        "department": "HR",
+        "duration_slots": 1,
+        "eligible_roles": [
+          "HR_OFFICER",
+          "HR_MANAGER"
+        ],
+        "predecessors": [
+          "T-ADM-01",
+          "T-ADM-02",
+          "T-IT-01",
+          "T-IT-02"
+        ],
+        "required_permission": "verify_hr",
+        "approval_key": null,
+        "cost": 0,
+        "deadline_slot": 1,
+        "feature": null
+      }
+    ]
+  },
+  "rl_horizon": 1
+}

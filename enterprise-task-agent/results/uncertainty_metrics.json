@@ -1,0 +1,208 @@
+{
+  "accepted_accuracy": 0.96,
+  "accepted_count": 75,
+  "brier_definition": "Sum over both categories, range [0, 2]; all predictions evaluated",
+  "brier_score": 0.31360653624383006,
+  "count": 240,
+  "examples": {
+    "consistent_independent": {
+      "authorises_action": false,
+      "candidate_value": "slot_2",
+      "conflicts": [],
+      "decision": "ACCEPT_EVIDENCE",
+      "evidence_summary": [
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.97,
+            "slot_4": 0.030000000000000027
+          },
+          "origin_id": "HR-A",
+          "reliability": 0.97,
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.97,
+            "slot_4": 0.030000000000000027
+          },
+          "origin_id": "HR-B",
+          "reliability": 0.97,
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "posterior": {
+        "slot_2": 0.9990443830961988,
+        "slot_4": 0.0009556169038012332
+      },
+      "posterior_confidence": 0.9990443830961988,
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "reason": "Grouped evidence reaches threshold",
+      "threshold": 0.9
+    },
+    "copies_not_independent": {
+      "authorises_action": false,
+      "candidate_value": "slot_2",
+      "conflicts": [],
+      "decision": "ACCEPT_EVIDENCE",
+      "evidence_summary": [
+        {
+          "copies": 8,
+          "likelihoods": {
+            "slot_2": 0.97,
+            "slot_4": 0.030000000000000027
+          },
+          "origin_id": "HR-A",
+          "reliability": 0.97,
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "posterior": {
+        "slot_2": 0.9699999999999999,
+        "slot_4": 0.03000000000000002
+      },
+      "posterior_confidence": 0.9699999999999999,
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "reason": "Grouped evidence reaches threshold",
+      "threshold": 0.9
+    },
+    "equal_conflict": {
+      "authorises_action": false,
+      "candidate_value": "slot_2",
+      "conflicts": [
+        "Independent sources report conflicting values"
+      ],
+      "decision": "VERIFY_WITH_AUTHORISED_PERSON",
+      "evidence_summary": [
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.97,
+            "slot_4": 0.030000000000000027
+          },
+          "origin_id": "HR-A",
+          "reliability": 0.97,
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.030000000000000027,
+            "slot_4": 0.97
+          },
+          "origin_id": "HR-B",
+          "reliability": 0.97,
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "posterior": {
+        "slot_2": 0.5000000000000002,
+        "slot_4": 0.4999999999999998
+      },
+      "posterior_confidence": 0.5000000000000002,
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "reason": "Missing, internally contradictory, or insufficient-confidence evidence",
+      "threshold": 0.9
+    },
+    "missing": {
+      "authorises_action": false,
+      "candidate_value": "slot_2",
+      "conflicts": [],
+      "decision": "VERIFY_WITH_AUTHORISED_PERSON",
+      "evidence_summary": [],
+      "posterior": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "posterior_confidence": 0.5,
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "reason": "Missing, internally contradictory, or insufficient-confidence evidence",
+      "threshold": 0.9
+    },
+    "old_conflict": {
+      "authorises_action": false,
+      "candidate_value": "slot_2",
+      "conflicts": [
+        "Independent sources report conflicting values"
+      ],
+      "decision": "ACCEPT_EVIDENCE",
+      "evidence_summary": [
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.9646015895658612,
+            "slot_4": 0.03539841043413883
+          },
+          "origin_id": "HR-17",
+          "reliability": 0.9646015895658612,
+          "source_class": "official",
+          "timestamp": "2026-10-20",
+          "value": "slot_2"
+        },
+        {
+          "copies": 1,
+          "likelihoods": {
+            "slot_2": 0.48425098687631407,
+            "slot_4": 0.5157490131236859
+          },
+          "origin_id": "MAIL-17",
+          "reliability": 0.5157490131236859,
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "posterior": {
+        "slot_2": 0.9623857120375453,
+        "slot_4": 0.03761428796245475
+      },
+      "posterior_confidence": 0.9623857120375453,
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      },
+      "reason": "Grouped evidence reaches threshold",
+      "threshold": 0.9
+    }
+  },
+  "model": {
+    "accept_threshold": 0.9,
+    "as_of": "2026-10-23",
+    "half_life_days": 180,
+    "hypotheses": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "reliabilities": {
+      "email": 0.7,
+      "official": 0.97,
+      "ticket": 0.85
+    },
+    "synthetic": true
+  },
+  "seed": 23,
+  "verification_rate": 0.6875
+}

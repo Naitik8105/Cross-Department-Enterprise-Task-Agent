@@ -1,0 +1,170 @@
+[
+  {
+    "request": "Kick off onboarding for EMP-017 please.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": true
+  },
+  {
+    "request": "EMP-017 is our new analyst, set them up with a desk and a MacBook.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": true
+  },
+  {
+    "request": "New starter EMP-017 next week. They will be fully remote.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": true
+  },
+  {
+    "request": "Get EMP-017 ready for day one, but no hardware please.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": false,
+    "desk": true
+  },
+  {
+    "request": "Onboarding request: EMP-017, seat on floor 2, laptop not required.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": false,
+    "desk": true
+  },
+  {
+    "request": "EMP-017 joins Monday. Desk not needed, they work from home; laptop yes.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": false
+  },
+  {
+    "request": "Please process the incoming hire EMP-017 and skip the desk.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": false
+  },
+  {
+    "request": "Hire paperwork done for EMP-017, now handle IT and admin only, no equipment or desk.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": false,
+    "desk": false
+  },
+  {
+    "request": "Can you onboard EMP-017? They already have a laptop from their previous team.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": false,
+    "desk": true
+  },
+  {
+    "request": "Welcome EMP-017 aboard: accounts, workstation and a desk near the window.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": true
+  },
+  {
+    "request": "EMP-017 starts tomorrow; just the IT account for now.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": false,
+    "desk": false
+  },
+  {
+    "request": "Need onboarding for EMP-017 with monitor and laptop, desk to be decided later so leave it out.",
+    "workflow": "onboarding",
+    "subject": "EMP-017",
+    "equipment": true,
+    "desk": false
+  },
+  {
+    "request": "I am locked out of my email, ticket 900.",
+    "workflow": "account_recovery",
+    "subject": "900",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Ticket 1955: user cannot sign in to their mailbox, please restore.",
+    "workflow": "account_recovery",
+    "subject": "1955",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Please unlock the account referenced in ticket #2509.",
+    "workflow": "account_recovery",
+    "subject": "2509",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Reset password for the requester of ticket number 900",
+    "workflow": "account_recovery",
+    "subject": "900",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "EB-1955 needs account recovery.",
+    "workflow": "account_recovery",
+    "subject": "1955",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "My Outlook keeps rejecting my login, see ticket 2509.",
+    "workflow": "account_recovery",
+    "subject": "2509",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Recover access to email for ticket 900 as soon as possible.",
+    "workflow": "account_recovery",
+    "subject": "900",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Can't log in since the weekend - ticket 1955.",
+    "workflow": "account_recovery",
+    "subject": "1955",
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Order lunch for the team.",
+    "workflow": null,
+    "subject": null,
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "What is the visitor policy?",
+    "workflow": null,
+    "subject": null,
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Please help.",
+    "workflow": null,
+    "subject": null,
+    "equipment": null,
+    "desk": null
+  },
+  {
+    "request": "Move EMP-003 to the finance floor.",
+    "workflow": null,
+    "subject": null,
+    "equipment": null,
+    "desk": null
+  }
+]

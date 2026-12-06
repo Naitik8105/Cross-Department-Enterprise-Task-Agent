@@ -1,0 +1,9 @@
+{
+  "name": "workflow_failure",
+  "description": "Primary IT route fails after HR verification.",
+  "replace": {},
+  "planning_remove": [
+    "primary_route"
+  ],
+  "rl_search_success": 0.1
+}

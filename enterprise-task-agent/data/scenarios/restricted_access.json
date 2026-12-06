@@ -1,0 +1,8 @@
+{
+  "name": "restricted_access",
+  "description": "An EMPLOYEE requester may not open the case; IT cannot read payroll.",
+  "replace": {},
+  "requester_role": "EMPLOYEE",
+  "search_query": "payroll salary bank",
+  "rl_permission": false
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "query": "equipment director approval policy",
+    "relevant_ids": [
+      "DOC-001",
+      "DOC-016"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "verify HR identity",
+    "relevant_ids": [
+      "DOC-002",
+      "DOC-015"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "desk workspace seating",
+    "relevant_ids": [
+      "DOC-003",
+      "DOC-014"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "standard account provisioning",
+    "relevant_ids": [
+      "DOC-004",
+      "DOC-010"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "maximum budget ceiling",
+    "relevant_ids": [
+      "DOC-009"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "failed IT recovery fallback",
+    "relevant_ids": [
+      "DOC-010"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "onboarding deadline blockers",
+    "relevant_ids": [
+      "DOC-013"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "sensitive permission role access",
+    "relevant_ids": [
+      "DOC-019"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "visitor reception badge",
+    "relevant_ids": [
+      "DOC-022"
+    ],
+    "role": "IT_ADMIN"
+  },
+  {
+    "query": "staff unavailable calendar",
+    "relevant_ids": [
+      "DOC-017"
+    ],
+    "role": "IT_ADMIN"
+  }
+]

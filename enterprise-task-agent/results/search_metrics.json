@@ -1,0 +1,534 @@
+{
+  "documents": {
+    "keyword": {
+      "access_leak_count": 0,
+      "precision_at_3": 0.4333333333333333,
+      "queries": [
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "equipment director approval policy",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-001",
+              "rank": 1,
+              "score": 4.0,
+              "snippet": "Equipment laptop purchase requires director external approval and finance budget check.",
+              "title": "Equipment approval policy"
+            },
+            {
+              "id": "DOC-008",
+              "rank": 2,
+              "score": 2.0,
+              "snippet": "Laptop equipment purchase request approval pending finance budget.",
+              "title": "Equipment request ticket"
+            },
+            {
+              "id": "DOC-016",
+              "rank": 3,
+              "score": 2.0,
+              "snippet": "Rejected equipment approval cannot purchase request manager verification.",
+              "title": "Approval rejection"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "verify HR identity",
+          "recall_at_3": 0.5,
+          "results": [
+            {
+              "id": "DOC-002",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Verify joining date identity and onboarding employee records with HR.",
+              "title": "HR verification guide"
+            },
+            {
+              "id": "DOC-003",
+              "rank": 2,
+              "score": 1.0,
+              "snippet": "Administration allocates workspace desk seating after HR verification.",
+              "title": "Desk allocation procedure"
+            },
+            {
+              "id": "DOC-004",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "desk workspace seating",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-003",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Administration allocates workspace desk seating after HR verification.",
+              "title": "Desk allocation procedure"
+            },
+            {
+              "id": "DOC-014",
+              "rank": 2,
+              "score": 3.0,
+              "snippet": "Desk seating workspace ticket pending administration allocation.",
+              "title": "Desk ticket"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "standard account provisioning",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-004",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            },
+            {
+              "id": "DOC-010",
+              "rank": 2,
+              "score": 2.0,
+              "snippet": "Failed IT account provisioning escalate authorised fallback manual account route.",
+              "title": "IT failure recovery"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "maximum budget ceiling",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-009",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Maximum equipment onboarding budget 1200 finance cost allocation.",
+              "title": "Budget ceiling"
+            },
+            {
+              "id": "DOC-001",
+              "rank": 2,
+              "score": 1.0,
+              "snippet": "Equipment laptop purchase requires director external approval and finance budget check.",
+              "title": "Equipment approval policy"
+            },
+            {
+              "id": "DOC-008",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "Laptop equipment purchase request approval pending finance budget.",
+              "title": "Equipment request ticket"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "failed IT recovery fallback",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-010",
+              "rank": 1,
+              "score": 4.0,
+              "snippet": "Failed IT account provisioning escalate authorised fallback manual account route.",
+              "title": "IT failure recovery"
+            },
+            {
+              "id": "DOC-004",
+              "rank": 2,
+              "score": 1.0,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "onboarding deadline blockers",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-013",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Complete onboarding tasks before deadline slot 8 report blockers.",
+              "title": "Onboarding deadline"
+            },
+            {
+              "id": "DOC-002",
+              "rank": 2,
+              "score": 1.0,
+              "snippet": "Verify joining date identity and onboarding employee records with HR.",
+              "title": "HR verification guide"
+            },
+            {
+              "id": "DOC-007",
+              "rank": 3,
+              "score": 1.0,
+              "snippet": "Employee EMP-017 joining date slot 2 old provisional onboarding message.",
+              "title": "Joining date old email"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "sensitive permission role access",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-019",
+              "rank": 1,
+              "score": 4.0,
+              "snippet": "Permission role access sensitive document filter before search ranking.",
+              "title": "Role access policy"
+            },
+            {
+              "id": "DOC-004",
+              "rank": 2,
+              "score": 1.0,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "visitor reception badge",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-022",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Visitors sign reception register with temporary badge.",
+              "title": "Visitor policy"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "staff unavailable calendar",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-017",
+              "rank": 1,
+              "score": 3.0,
+              "snippet": "Staff unavailable working slot availability calendar task scheduling.",
+              "title": "Leave calendar"
+            }
+          ]
+        }
+      ],
+      "recall_at_3": 0.95
+    },
+    "tfidf": {
+      "access_leak_count": 0,
+      "precision_at_3": 0.4666666666666666,
+      "queries": [
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "equipment director approval policy",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-001",
+              "rank": 1,
+              "score": 0.6301739224639318,
+              "snippet": "Equipment laptop purchase requires director external approval and finance budget check.",
+              "title": "Equipment approval policy"
+            },
+            {
+              "id": "DOC-016",
+              "rank": 2,
+              "score": 0.3302762212086085,
+              "snippet": "Rejected equipment approval cannot purchase request manager verification.",
+              "title": "Approval rejection"
+            },
+            {
+              "id": "DOC-008",
+              "rank": 3,
+              "score": 0.2919270175701305,
+              "snippet": "Laptop equipment purchase request approval pending finance budget.",
+              "title": "Equipment request ticket"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "verify HR identity",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-002",
+              "rank": 1,
+              "score": 0.5774711920587821,
+              "snippet": "Verify joining date identity and onboarding employee records with HR.",
+              "title": "HR verification guide"
+            },
+            {
+              "id": "DOC-015",
+              "rank": 2,
+              "score": 0.0900442969807548,
+              "snippet": "Conflicting joining date records require authorised HR verification.",
+              "title": "Verification conflict"
+            },
+            {
+              "id": "DOC-003",
+              "rank": 3,
+              "score": 0.08518159568603814,
+              "snippet": "Administration allocates workspace desk seating after HR verification.",
+              "title": "Desk allocation procedure"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "desk workspace seating",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-014",
+              "rank": 1,
+              "score": 0.6358838075339351,
+              "snippet": "Desk seating workspace ticket pending administration allocation.",
+              "title": "Desk ticket"
+            },
+            {
+              "id": "DOC-003",
+              "rank": 2,
+              "score": 0.611600910995109,
+              "snippet": "Administration allocates workspace desk seating after HR verification.",
+              "title": "Desk allocation procedure"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 0.13719065857745824,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.6666666666666666,
+          "query": "standard account provisioning",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-004",
+              "rank": 1,
+              "score": 0.5424934652778818,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            },
+            {
+              "id": "DOC-010",
+              "rank": 2,
+              "score": 0.33797487680530036,
+              "snippet": "Failed IT account provisioning escalate authorised fallback manual account route.",
+              "title": "IT failure recovery"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 0.1302915142075973,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "maximum budget ceiling",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-009",
+              "rank": 1,
+              "score": 0.6749948104696676,
+              "snippet": "Maximum equipment onboarding budget 1200 finance cost allocation.",
+              "title": "Budget ceiling"
+            },
+            {
+              "id": "DOC-008",
+              "rank": 2,
+              "score": 0.1342050757232467,
+              "snippet": "Laptop equipment purchase request approval pending finance budget.",
+              "title": "Equipment request ticket"
+            },
+            {
+              "id": "DOC-001",
+              "rank": 3,
+              "score": 0.11567040598793456,
+              "snippet": "Equipment laptop purchase requires director external approval and finance budget check.",
+              "title": "Equipment approval policy"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "failed IT recovery fallback",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-010",
+              "rank": 1,
+              "score": 0.6122049476282267,
+              "snippet": "Failed IT account provisioning escalate authorised fallback manual account route.",
+              "title": "IT failure recovery"
+            },
+            {
+              "id": "DOC-004",
+              "rank": 2,
+              "score": 0.1640288374210095,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            },
+            {
+              "id": "DOC-020",
+              "rank": 3,
+              "score": 0.1057743539427516,
+              "snippet": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+              "title": "Incoming employee checklist"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "onboarding deadline blockers",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-013",
+              "rank": 1,
+              "score": 0.6898141342157001,
+              "snippet": "Complete onboarding tasks before deadline slot 8 report blockers.",
+              "title": "Onboarding deadline"
+            },
+            {
+              "id": "DOC-009",
+              "rank": 2,
+              "score": 0.10060757985413406,
+              "snippet": "Maximum equipment onboarding budget 1200 finance cost allocation.",
+              "title": "Budget ceiling"
+            },
+            {
+              "id": "DOC-002",
+              "rank": 3,
+              "score": 0.09470153997444913,
+              "snippet": "Verify joining date identity and onboarding employee records with HR.",
+              "title": "HR verification guide"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "sensitive permission role access",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-019",
+              "rank": 1,
+              "score": 0.7396473697615155,
+              "snippet": "Permission role access sensitive document filter before search ranking.",
+              "title": "Role access policy"
+            },
+            {
+              "id": "DOC-004",
+              "rank": 2,
+              "score": 0.11752835603017443,
+              "snippet": "Create standard IT account only after HR verification with provision permission.",
+              "title": "IT account provisioning"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "visitor reception badge",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-022",
+              "rank": 1,
+              "score": 0.603456756012286,
+              "snippet": "Visitors sign reception register with temporary badge.",
+              "title": "Visitor policy"
+            }
+          ]
+        },
+        {
+          "precision_at_3": 0.3333333333333333,
+          "query": "staff unavailable calendar",
+          "recall_at_3": 1.0,
+          "results": [
+            {
+              "id": "DOC-017",
+              "rank": 1,
+              "score": 0.6693166890500587,
+              "snippet": "Staff unavailable working slot availability calendar task scheduling.",
+              "title": "Leave calendar"
+            }
+          ]
+        }
+      ],
+      "recall_at_3": 1.0
+    }
+  },
+  "graph": {
+    "bfs": {
+      "edges": 2,
+      "mean_runtime_seconds": 2.3799800328561107e-06,
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "repetitions": 50,
+      "visited": 5
+    },
+    "dfs": {
+      "edges": 2,
+      "mean_runtime_seconds": 1.3765399307885672e-06,
+      "path": [
+        "EMP-014",
+        "EMP-007",
+        "EMP-002"
+      ],
+      "repetitions": 50,
+      "visited": 3
+    }
+  },
+  "query_count": 10,
+  "seed": "deterministic"
+}

@@ -1,0 +1,13 @@
+{
+  "EMP-017": {
+    "field": "joining_date",
+    "value": "slot_2",
+    "updated": "2026-10-22T09:00:00Z",
+    "origin_id": "HRIS-EMP-017",
+    "source_class": "official",
+    "allowed_roles": [
+      "HR_MANAGER",
+      "HR_OFFICER"
+    ]
+  }
+}

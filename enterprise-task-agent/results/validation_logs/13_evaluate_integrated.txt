@@ -1,0 +1,10 @@
+Recorded 48 integrated runs, 8 seeded comparisons and 2 local model reports.
+Request interpretation (grounded parser, held out): 83.3% of 24
+normal               q_learning completed 100%  IT calls 2.26  IT reward 99.5
+normal               rules      completed 100%  IT calls 2.26  IT reward 99.5
+conflicting_records  q_learning completed 100%  IT calls 2.26  IT reward 99.5
+conflicting_records  rules      completed 100%  IT calls 2.26  IT reward 99.5
+approval_pending     q_learning completed 78%  IT calls 4.52  IT reward 74.2
+approval_pending     rules      completed 78%  IT calls 4.52  IT reward 74.2
+workflow_failure     q_learning completed 90%  IT calls 2.00  IT reward 90.0
+workflow_failure     rules      completed 96%  IT calls 2.50  IT reward 88.9

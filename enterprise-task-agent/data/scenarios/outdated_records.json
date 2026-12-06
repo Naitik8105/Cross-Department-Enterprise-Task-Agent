@@ -1,0 +1,446 @@
+{
+  "name": "outdated_records",
+  "description": "The only joining record is stale; the HR system of record is current.",
+  "replace": {
+    "documents": [
+      {
+        "id": "DOC-001",
+        "title": "Equipment approval policy",
+        "body": "Equipment laptop purchase requires director external approval and finance budget check.",
+        "department": "Finance",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-001"
+      },
+      {
+        "id": "DOC-002",
+        "title": "HR verification guide",
+        "body": "Verify joining date identity and onboarding employee records with HR.",
+        "department": "HR",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-002"
+      },
+      {
+        "id": "DOC-003",
+        "title": "Desk allocation procedure",
+        "body": "Administration allocates workspace desk seating after HR verification.",
+        "department": "Administration",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-003"
+      },
+      {
+        "id": "DOC-004",
+        "title": "IT account provisioning",
+        "body": "Create standard IT account only after HR verification with provision permission.",
+        "department": "IT",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-004"
+      },
+      {
+        "id": "DOC-005",
+        "title": "Private payroll EMP-017",
+        "body": "Restricted payroll salary 73000 bank account FAKE-017.",
+        "department": "Finance",
+        "source_type": "record",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "DIRECTOR"
+        ],
+        "origin_id": "ORIGIN-005"
+      },
+      {
+        "id": "DOC-006",
+        "title": "Joining record EMP-017",
+        "body": "HR official joining date slot 2 employee onboarding identity confirmed.",
+        "department": "HR",
+        "source_type": "record",
+        "timestamp": "2025-01-01T09:00:00Z",
+        "allowed_roles": [
+          "HR_MANAGER",
+          "HR_OFFICER"
+        ],
+        "origin_id": "ORIGIN-006"
+      },
+      {
+        "id": "DOC-007",
+        "title": "Joining date old email",
+        "body": "Employee EMP-017 joining date slot 2 old provisional onboarding message.",
+        "department": "HR",
+        "source_type": "email",
+        "timestamp": "2025-01-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-007"
+      },
+      {
+        "id": "DOC-008",
+        "title": "Equipment request ticket",
+        "body": "Laptop equipment purchase request approval pending finance budget.",
+        "department": "IT",
+        "source_type": "ticket",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-008"
+      },
+      {
+        "id": "DOC-009",
+        "title": "Budget ceiling",
+        "body": "Maximum equipment onboarding budget 1200 finance cost allocation.",
+        "department": "Finance",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-009"
+      },
+      {
+        "id": "DOC-010",
+        "title": "IT failure recovery",
+        "body": "Failed IT account provisioning escalate authorised fallback manual account route.",
+        "department": "IT",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-010"
+      },
+      {
+        "id": "DOC-011",
+        "title": "Directory management",
+        "body": "HR manager reporting hierarchy management responsible employee contact.",
+        "department": "Management",
+        "source_type": "record",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-011"
+      },
+      {
+        "id": "DOC-012",
+        "title": "Restricted personnel notes",
+        "body": "Private disciplinary case FAKE sensitive HR personnel detail.",
+        "department": "HR",
+        "source_type": "record",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "HR_MANAGER"
+        ],
+        "origin_id": "ORIGIN-012"
+      },
+      {
+        "id": "DOC-013",
+        "title": "Onboarding deadline",
+        "body": "Complete onboarding tasks before deadline slot 8 report blockers.",
+        "department": "Management",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-013"
+      },
+      {
+        "id": "DOC-014",
+        "title": "Desk ticket",
+        "body": "Desk seating workspace ticket pending administration allocation.",
+        "department": "Administration",
+        "source_type": "ticket",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-014"
+      },
+      {
+        "id": "DOC-015",
+        "title": "Verification conflict",
+        "body": "Conflicting joining date records require authorised HR verification.",
+        "department": "HR",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-015"
+      },
+      {
+        "id": "DOC-016",
+        "title": "Approval rejection",
+        "body": "Rejected equipment approval cannot purchase request manager verification.",
+        "department": "Finance",
+        "source_type": "email",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-016"
+      },
+      {
+        "id": "DOC-017",
+        "title": "Leave calendar",
+        "body": "Staff unavailable working slot availability calendar task scheduling.",
+        "department": "Administration",
+        "source_type": "record",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-017"
+      },
+      {
+        "id": "DOC-018",
+        "title": "Non overlap rule",
+        "body": "An employee cannot perform overlapping tasks in one working slot.",
+        "department": "Management",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-018"
+      },
+      {
+        "id": "DOC-019",
+        "title": "Role access policy",
+        "body": "Permission role access sensitive document filter before search ranking.",
+        "department": "Management",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-019"
+      },
+      {
+        "id": "DOC-020",
+        "title": "Incoming employee checklist",
+        "body": "EMP-017 onboarding HR finance desk IT account equipment checklist.",
+        "department": "HR",
+        "source_type": "record",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-020"
+      },
+      {
+        "id": "DOC-021",
+        "title": "Equipment ticket copy",
+        "body": "Laptop equipment purchase request approval pending finance budget.",
+        "department": "IT",
+        "source_type": "ticket",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-008"
+      },
+      {
+        "id": "DOC-022",
+        "title": "Visitor policy",
+        "body": "Visitors sign reception register with temporary badge.",
+        "department": "Administration",
+        "source_type": "policy",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "allowed_roles": [
+          "DIRECTOR",
+          "HR_MANAGER",
+          "FINANCE_MANAGER",
+          "ADMIN_MANAGER",
+          "IT_MANAGER",
+          "HR_OFFICER",
+          "FINANCE_OFFICER",
+          "ADMIN_OFFICER",
+          "IT_ADMIN",
+          "EMPLOYEE"
+        ],
+        "origin_id": "ORIGIN-022"
+      }
+    ]
+  }
+}

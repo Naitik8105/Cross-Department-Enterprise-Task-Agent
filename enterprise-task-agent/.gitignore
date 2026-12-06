@@ -1,0 +1,12 @@
+.venv/
+models/smollm2/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env*
+*.pem
+*.key
+results/large/

@@ -1,0 +1,82 @@
+{
+  "scenarios": {
+    "normal": {
+      "status": "SOLVED",
+      "actions": [
+        "verify_hr",
+        "check_budget",
+        "assign_desk",
+        "create_admin_record",
+        "provision_primary",
+        "issue_equipment"
+      ],
+      "cost": 6.0,
+      "length": 6,
+      "explored": 38,
+      "runtime_seconds": 0.0005356100000426522,
+      "reasons": []
+    },
+    "approval_pending": {
+      "status": "BLOCKED",
+      "actions": [],
+      "cost": 0,
+      "length": 0,
+      "explored": 33,
+      "runtime_seconds": 0.0004044620000058785,
+      "reasons": [
+        "Equipment needs authorised external Finance-route approval; request does not grant it"
+      ]
+    },
+    "approval_rejected": {
+      "status": "BLOCKED",
+      "actions": [],
+      "cost": 0,
+      "length": 0,
+      "explored": 33,
+      "runtime_seconds": 0.0004041029997097212,
+      "reasons": [
+        "Equipment needs authorised external Finance-route approval; request does not grant it"
+      ]
+    },
+    "insufficient_budget": {
+      "status": "BLOCKED",
+      "actions": [],
+      "cost": 0,
+      "length": 0,
+      "explored": 17,
+      "runtime_seconds": 0.00019005800004379125,
+      "reasons": [
+        "Budget insufficient"
+      ]
+    },
+    "unavailable_staff": {
+      "status": "NO_PLAN",
+      "actions": [],
+      "cost": 0,
+      "length": 0,
+      "explored": 17,
+      "runtime_seconds": 0.00016808899999887217,
+      "reasons": [
+        "Goal unreachable in current action model"
+      ]
+    },
+    "workflow_failure": {
+      "status": "SOLVED",
+      "actions": [
+        "verify_hr",
+        "check_budget",
+        "assign_desk",
+        "create_admin_record",
+        "provision_fallback",
+        "issue_equipment"
+      ],
+      "cost": 8.0,
+      "length": 6,
+      "explored": 38,
+      "runtime_seconds": 0.0007721800002400414,
+      "reasons": []
+    }
+  },
+  "success_rate": 0.3333333333333333,
+  "expected_status_accuracy": 1.0
+}

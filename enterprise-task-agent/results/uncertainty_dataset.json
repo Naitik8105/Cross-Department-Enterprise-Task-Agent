@@ -1,0 +1,5109 @@
+{
+  "held_out_labels": [
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_4",
+    "slot_2",
+    "slot_2",
+    "slot_4",
+    "slot_2",
+    "slot_4",
+    "slot_4"
+  ],
+  "inference_inputs": [
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-1-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-1-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-1-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-1-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-4-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-4-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-4-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-4-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-5-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-5-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-5-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-5-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-6-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-6-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-6-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-7-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-7-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-7-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-8-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-8-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-8-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-8-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-9-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-10-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-10-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-10-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-10-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-11-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-12-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-12-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-12-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-14-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-14-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-14-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-15-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-15-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-16-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-16-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-16-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-17-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-17-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-17-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-18-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-18-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-18-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-18-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-19-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-19-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-19-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-21-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-21-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-21-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-21-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-22-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-23-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-23-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-24-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-24-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-28-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-28-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-28-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-28-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-29-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-29-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-30-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-30-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-30-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-31-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-31-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-32-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-32-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-32-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-32-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-33-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-34-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-34-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-34-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-34-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-34-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-35-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-35-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-35-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-36-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-36-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-37-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-37-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-38-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-38-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-39-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-39-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-39-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-40-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-40-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-40-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-41-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-44-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-44-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-44-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-45-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-45-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-45-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-45-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-47-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-47-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-47-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-48-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-48-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-48-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-48-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-50-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-50-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-50-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-50-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-52-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-52-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-52-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-53-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-53-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-53-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-53-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-53-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-54-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-54-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-55-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-55-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-56-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-56-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-57-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-57-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-59-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-60-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-60-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-61-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-61-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-61-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-61-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-61-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-63-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-63-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-63-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-63-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-64-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-64-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-64-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-64-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-65-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-65-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-65-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-66-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-66-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-66-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-66-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-66-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-67-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-67-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-69-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-70-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-70-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-70-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-70-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-70-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-71-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-72-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-72-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-72-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-72-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-73-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-74-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-74-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-74-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-74-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-75-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-75-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-77-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-77-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-78-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-78-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-79-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-80-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-81-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-81-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-81-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-82-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-82-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-83-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-83-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-83-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-84-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-84-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-85-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-85-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-86-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-86-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-87-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-88-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-88-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-88-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-89-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-89-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-90-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-90-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-90-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-92-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-92-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-92-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-92-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-93-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-93-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-95-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-95-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-95-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-95-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-97-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-97-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-99-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-99-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-100-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-100-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-102-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-103-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-103-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-103-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-103-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-105-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-105-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-105-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-106-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-106-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-106-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-106-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-107-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-107-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-108-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-108-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-108-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-109-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-109-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-109-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-110-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-110-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-111-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-111-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-111-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-111-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-112-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-112-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-112-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-113-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-115-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-116-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-116-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-116-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-116-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-117-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-117-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-117-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-118-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-118-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-118-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-119-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-119-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-119-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-122-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-122-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-123-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-123-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-125-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-125-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-125-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-126-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-127-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-127-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-127-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-127-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-129-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-130-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-130-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-130-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-131-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-131-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-131-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-132-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-132-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-133-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-134-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-135-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-135-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-135-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-135-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-136-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-136-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-137-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-138-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-138-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-138-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-139-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-139-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-142-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-142-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-143-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-144-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-144-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-145-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-145-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-145-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-146-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-146-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-147-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-147-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-147-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-147-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-147-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-148-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-149-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-149-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-149-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-149-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-150-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-150-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-150-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-150-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-150-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-151-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-151-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-151-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-151-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-152-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-152-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-152-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-152-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-153-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-153-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-154-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-156-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-156-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-156-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-157-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-157-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-157-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-157-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-158-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-158-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-158-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-159-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-159-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-160-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-160-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-160-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-160-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-165-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-167-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-167-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-167-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-168-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-168-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-168-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-169-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-169-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-170-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-170-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-172-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-172-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-173-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-173-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-173-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-174-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-174-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-175-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-176-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-176-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-176-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-176-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-178-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-178-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-179-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-180-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-180-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-180-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-181-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-181-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-181-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-182-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-182-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-183-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-183-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-183-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-184-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-184-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-185-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-185-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-186-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-187-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-187-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-187-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-190-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-190-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-191-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-191-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-192-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-192-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-192-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-192-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-193-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-193-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-194-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-194-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-194-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-194-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-194-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-195-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-196-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-197-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-197-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-197-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-197-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-197-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-198-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-198-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-198-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-198-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-199-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-199-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-199-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-199-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-199-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-200-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-200-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-201-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-201-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-201-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-201-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-202-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-205-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-205-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-205-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-206-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-207-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-209-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-210-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-210-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-212-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-212-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-212-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-213-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-214-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-214-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-214-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-214-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-215-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-215-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-219-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-220-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-220-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-220-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-222-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-222-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-222-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-223-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-223-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-224-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-224-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-224-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-225-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-225-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-225-SOURCE-1",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-226-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-226-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-227-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-228-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-228-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-230-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-230-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-230-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-230-SOURCE-2",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-231-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-231-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-232-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-232-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-232-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-233-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-233-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-234-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-234-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-234-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-234-SOURCE-2",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-235-SOURCE-0",
+          "source_class": "ticket",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-236-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-236-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-237-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-237-SOURCE-1",
+          "source_class": "email",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-237-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-237-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-238-SOURCE-0",
+          "source_class": "email",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        },
+        {
+          "origin_id": "CASE-238-SOURCE-1",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_4"
+        },
+        {
+          "origin_id": "CASE-238-SOURCE-2",
+          "source_class": "ticket",
+          "timestamp": "2026-10-23",
+          "value": "slot_4"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    },
+    {
+      "evidence": [
+        {
+          "origin_id": "CASE-239-SOURCE-0",
+          "source_class": "official",
+          "timestamp": "2025-01-01",
+          "value": "slot_2"
+        }
+      ],
+      "priors": {
+        "slot_2": 0.5,
+        "slot_4": 0.5
+      }
+    }
+  ],
+  "model": {
+    "accept_threshold": 0.9,
+    "as_of": "2026-10-23",
+    "half_life_days": 180,
+    "hypotheses": {
+      "slot_2": 0.5,
+      "slot_4": 0.5
+    },
+    "reliabilities": {
+      "email": 0.7,
+      "official": 0.97,
+      "ticket": 0.85
+    },
+    "synthetic": true
+  },
+  "seed": 23
+}
