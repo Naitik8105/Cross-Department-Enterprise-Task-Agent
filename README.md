@@ -4,8 +4,6 @@
 
 A local multi-agent system that carries out cross-department requests: **employee onboarding** and **IT account recovery**. You type a request in plain English. A **manager agent** reads it and splits it into subtasks. Then **HR, Finance, Administration and IT agents** gather evidence and act, each with only its own tools and permissions. Every decision is made or checked by five AI modules: **search, constraint satisfaction, planning, Bayesian reasoning and reinforcement learning**. A **generative-AI multi-agent layer** sits on top of them. The result is a full case ledger and a final report saying what was completed, what was blocked and why, and what needs a human.
 
-> 🎬 **Demo video:** _add link here_ (file: `Group2_Enterprise_Agent_demo.mp4`) · 📄 **Final report:** [docs/final_report.md](docs/final_report.md) · 👥 **Contributions:** [section 13](#13-team-and-contributions)
-
 ---
 
 ## Contents
